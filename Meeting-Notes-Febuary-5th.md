@@ -60,5 +60,6 @@ Blockers?:
 Use issue tracker for milestones. Use Javadoc.
 
 
-Mockups then storyboard. jUnit tests follow use cases, don't necessarily need to work.
-Follow use case templates (Flow) from Prof Hindle and put on wiki. 
+Mock-ups then storyboard. jUnit tests follow use cases, don't necessarily need to work.
+Follow use case templates (Flow) from Prof Hindle and put on wiki. Also match with mock-up/storyboard.
+Get working on Glossary, project domain definitions. Don't just start from one person's app, build up a new one implementing (citing) stuff from our prototypes.
