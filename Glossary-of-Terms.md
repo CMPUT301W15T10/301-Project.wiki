@@ -1,10 +1,10 @@
-**Users:**
-* Claimant - Can add/edit/delete claims that are currently in progress or have been returned. Can view claims that have been submitted or approved as well as the approver's name.
+**Users:**  
+* Claimant - Can add/edit/delete claims that are currently in progress or have been returned. Can view claims that have been submitted or approved as well as the approver's name.  
 * Approver - Views claims that have been submitted for approval and the user that submitted them. Can either return or approve the claim's status
 
 
-**General Terms:**
-* Claim - An object that has a name, start and end date, destinations of travel, reason for travel, status, associated tags, list of expense items and total currencies 
-* Expense/Expense Item - An object with a name, the date of expense, the category of expense, a textual description as well as amount spent with a specific currency. Also has an optional receipt photograph.
-* Tag - An alphanumeric string that can be attached to a claim for use in sorting of claims
+**General Terms:**  
+* Claim - An object that has a name, start and end date, destinations of travel, reason for travel, status, associated tags, list of expense items and total currencies   
+* Expense/Expense Item - An object with a name, the date of expense, the category of expense, a textual description as well as amount spent with a specific currency. Also has an optional receipt photograph.  
+* Tag - An alphanumeric string that can be attached to a claim for use in sorting of claims  
 * Receipt/Receipt Photograph - A photo taken of the physical receipt that can be attached to a specific expense item. Cannot be larger than 65536 bytes.
