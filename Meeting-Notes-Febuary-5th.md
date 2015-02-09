@@ -1,61 +1,41 @@
-Alex  
-Have Done:  
-* Read project part 2, requirements, talked to other groups  
+## Scrum ##
+
+**Alex**  
+Have Done: Read project part 2, requirements, talked to other groups   
+Going to do: What I want you to do, available by email  
+Blockers: None    
+
+**Charles**  
+Have done: Read project part 2, requirements  
+Going to do: Learn more!  
+Blockers: None  
+
+**Blaine**  
+Have done: Not much  
 Going to do:   
-* What I want you to do, available by email  
-Blockers?:  
-* None  
+Blockers: None  
 
-Charles  
-Have done:  
-* Read project part 2, requirements  
+**William**  
+Have done: Read project part 2, requirements  
+Going to do: Learn more!  
+Blockers: None  
+
+**Morgan**  
+Have done: Not much  
+Going to do: Read the requirements/user stories  
+Blockers: None  
+
+**Jordan**  
+Have done: Read project part 2, requirements. Created scheduler. Started UI.    
+Going to do: Java/Android  
+Blockers: None  
+
+**Edmond**  
+Have done: Read requirements stuff  
 Going to do:  
-* Learn more!  
-Blockers?:  
-* None  
+Blockers: None  
 
-Blaine  
-Have done:  
-* Not much  
-Going to do:  
-  
-Blockers?:  
-* None  
-
-William  
-Have done:  
-* Read project part 2, requirements  
-Going to do:  
-* Learn more!  
-Blockers?:  
-* None  
-
-Morgan  
-Have done:  
-* Not much  
-Going to do:  
-* Read the requirements/user stories  
-Blockers?:  
-* None  
-
-Jordan  
-Have done:  
-* Read-ish project part 2, requirements
-* Created scheduler
-* Started UI  
-Going to do:  
-* Java/Android  
-Blockers?:  
-* None  
-
-Edmond  
-Have done:  
-* Read requirements stuff  
-Going to do:  
-  
-Blockers?:  
-* None  
-
+## Main Meeting ##
 
 Use issue tracker for milestones. Use Javadoc.
 
