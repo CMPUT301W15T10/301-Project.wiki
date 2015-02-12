@@ -15,7 +15,7 @@
  * the ui mockups that are in the repo look nice
  * please make a wiki page that embeds all of the images
  * no storyboard yet
- * make sure that your UI lines up with your usecases (anything mentioned in the 
+ * make sure that your UI lines up with your usecases (anything mentioned in the uses cases should show up in the mockups)
  * Why is there a save button and a submit button on UI:ClaimView?
  * There is a button to take me to the application settings, but no application settings in the mockups.
 
