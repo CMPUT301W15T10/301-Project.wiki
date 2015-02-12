@@ -1,38 +1,41 @@
 ## Scrum ##
 
 **Alex**  
-Have Done:    
-Going to do:  
-Blockers:  
+Have Done: Looked through our repo, made a wiki page with feedback      
+Going to do: Answer our questions, talk to use about the feedback, marked part 2  
+Blockers: None  
 
 **Charles**  
-Have done:   
-Going to do:   
-Blockers:   
+Have done: Use cases, setup a lot the wiki, added the license.   
+Going to do: Group work!   
+Blockers:  None 
 
 **Blaine**  
-Have done:   
-Going to do:   
-Blockers:   
+Have done: Doc -> Markdown converter! Changed some use cases. Reviewed UI and other wiki pages   
+Going to do: Unit tests
+Blockers: None  
 
 **William**  
-Have done:   
-Going to do:   
-Blockers:   
+Have done: Worked on use cases, added to wiki pages    
+Going to do: Finish use cases   
+Blockers: None   
 
 **Morgan**  
-Have done:   
-Going to do:   
-Blockers:   
+Have done: Helped with use cases, finished US 8-9.   
+Going to do: Work with the team to get UC done.   
+Blockers: None   
 
 **Jordan**  
-Have done:     
-Going to do:   
-Blockers:   
+Have done: UI mock-ups, worked on the Use cases     
+Going to do: Finalize UI and storyboard?   
+Blockers: Communication (people are busy)     
 
 **Edmond**  
-Have done:   
-Going to do:  
-Blockers:   
+Have done: Looked at UI and use cases.    
+Going to do: Unit testing! 
+Blockers: None   
 
-## Main Meeting ##
+## Main Meeting ##  
+Streamlined communication program? (slack)  
+Discussed feedback that was given.  
+
