@@ -135,7 +135,7 @@ Postcondition: The expense item is flagged as being incomplete, which will be sh
 Use case name: Expense Review  
 Participating actors: Claimant  
 Goal: To review details of any expense.  
-Trigger: Claimant clicks on an expense on the claims expense list  .
+Trigger: Claimant clicks on an expense on the claims expense list.  
 Precondition: Claimant must be on the Claim Expense List view page, signed in as a user, have created a claim, and have create an expense  
 Postcondition: On success, the claimant is taken to an expense details page, which lists all of the details of a claim, including date, category, textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness status.  
 **Basic Flow:**  
