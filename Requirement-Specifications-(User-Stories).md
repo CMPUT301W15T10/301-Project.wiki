@@ -228,14 +228,44 @@ Precondition: User must be signed in as an approver
 Postcondition: Approver should have a list of claims correctly ordered by the system which they can view.  
 **Basic Flow:**  
 
-**UC 8) (User story 8.04.01)**  
-Use case name:   
-Participating actors:   
-Goal:   
-Trigger:   
-Precondition:  
-Postcondition:  
+**UC XXXX) (User story 8.04.01)**  
+Use case name: Expenses List for Submitted Claim  
+Participating actors: Approver  
+Goal: Display list of all expense items for a claim by order of entry.  
+Trigger: Approver selects a submitted claim to look at  
+Precondition: User must be signed in as an approver  
+Postcondition: Approver should have a list of expense items correctly ordered by the system. Each expense item should display its date, category, textual description, amount spent, unit of currency, and whether it has a photographic receipt  
 **Basic Flow:**  
 
+**UC XXXX) (User story 8.05.01)**  
+Use case name: Display receipt for expense item  
+Participating actors: Approver  
+Goal: Display the receipt for an expense item, if it has one  
+Trigger: Approver selects the expense item  
+Precondition: The item must have an attached photographic receipt  
+Postcondition: System should display the photographic receipt attached to the expense item  
+**Basic Flow:**  
 
+**UC XXXX) (User story 8.06.01)**  
+Use case name: Add comment to Claim  
+Participating actors: Approver  
+Goal: Add a comment to a claim  
+Trigger: Approver presses the add comment button  
+Precondition: The approver must be viewing the information for a submitted expense claim  
+Postcondition: The System will save the comment with the claim  
+**Basic Flow:**  
+System prompts the user for the comment  
+Approver enters the comment  
+
+
+**UC XXXX) (User story 8.07.01-8.08.01)**  
+Use case name: Approver Evaluated Claim?  
+Participating actors: Approver  
+Goal: Allow the approver to pass judgement on the expense claim  
+Trigger: Approver clicks the claim status decided button.  
+Precondition: The approver is viewing a submitted expense claim  
+Postcondition: The claims status is now either approved or returned, depending on what the approver decided  
+**Basic Flow:**  
+System asks approver if the claim was returned or approved  
+Approver selects/enters returned or approved  
 
