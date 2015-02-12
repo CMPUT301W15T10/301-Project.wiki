@@ -35,7 +35,7 @@ Have done: Looked at UI and use cases.
 Going to do: Unit testing! 
 Blockers: None   
 
-## Main Meeting ##  
+## Main Meeting
 Streamlined communication program? (slack)  
 Discussed feedback that was given.  
 
