@@ -195,9 +195,28 @@ Postcondition: On success, the claim is sent/submitted to the approver’s datab
 Use case name: Claim Not Approved  
 Participating actors: Claimant  
 Goal: Allow Claimant to respond to returned claims  
-Trigger: Claim is returned by approval  
+Trigger: Claim is returned by approver
 Precondition: Claimant earlier submitted claim, which was then returned by the approver.  
 Postcondition: Claimant can edit the claim, and the claims status is now returned  
+**Basic Flow:**  
+
+
+**UC XXXX) (User story 7.04.01)**  
+Use case name: Claim Approved  
+Participating actors: Claimant  
+Goal: Allow Claimant to know claim was approved  
+Trigger: Claim is approved by approver  
+Precondition: Claimant earlier submitted claim, which was then returned by the approver.  
+Postcondition: Claimant is still unable to edit the claim, and the claims status is now approved  
+**Basic Flow:**  
+
+**UC XXXX) (User story 7.05.01)**  
+Use case name: Claim Approver Comments  
+Participating actors: Claimant  
+Goal: Allow Claimant to view the most recent approvers name, and any comments they had, once a claim is returned or approved  
+Trigger: Claimant is viewing Claim information  
+Precondition: Approver has approved or returned the claim  
+Postcondition: Claimant can view approvers name and comments  
 **Basic Flow:**  
 
 **UC ??) (User story 8.01.01-8.03.01)**  
