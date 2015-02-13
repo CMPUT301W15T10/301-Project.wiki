@@ -1,5 +1,3 @@
-**CHARLES WAKE UP**
-
 # Use Case 1 (US 01.05.01, US 01.06.01)
 
 <table>
@@ -29,16 +27,18 @@
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>User presses the application’s icon in the app directory 
-User is prompted to enter their name
-User presses the sign-in button
-User is directed to the claims list screen</td>
+    <td>
+1. User presses the application’s icon in the app directory  
+2. User is prompted to enter their name   
+3. User presses the sign-in button   
+4. User is directed to the claims list screen</td>
   </tr>
   <tr>
     <td>Alternate Flow: </td>
-    <td>2.a     User does not enter a name
-3.a     User presses the sign-in button
-4.a     User is not directed to the claims list screen and remains on the sign-in screen</td>
+    <td>
+2.a  User does not enter a name
+3.a  User presses the sign-in button
+4.a  User is not directed to the claims list screen and remains on the sign-in screen</td>
   </tr>
 </table>
 
@@ -72,9 +72,10 @@ User is directed to the claims list screen</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>Input fields for claim details
-User fills in their start date of travel, end date of travel, destinations and reasons for destinations
-User presses save</td>
+    <td>
+1. Input fields for claim details
+2. User fills in their start date of travel, end date of travel, destinations and reasons for destinations
+3.User presses save</td>
   </tr>
   <tr>
     <td>Alternate flow:</td>
@@ -85,7 +86,7 @@ User presses save</td>
 </table>
 
 
-# Use Case 2 (US 01.03.01)
+# Use Case 3 (US 01.03.01)
 
 <table>
   <tr>
@@ -114,14 +115,15 @@ User presses save</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>User presses a claim from the list
-Claim is displayed
-User reviews and exits by hitting back once finished reviewing</td>
+    <td>
+1. User presses a claim from the list
+2. Claim is displayed
+3. User reviews and exits by hitting back once finished reviewing</td>
   </tr>
 </table>
 
 
-# Use Case 3 (US 01.04.01, US 01.06.01)
+# Use Case 4 (US 01.04.01, US 01.06.01)
 
 <table>
   <tr>
@@ -150,9 +152,10 @@ User reviews and exits by hitting back once finished reviewing</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>App displays an edit claim screen
-User applies edits to fields
-User presses save</td>
+    <td>
+1. App displays an edit claim screen
+2. User applies edits to fields
+3. User presses save</td>
   </tr>
   <tr>
     <td>Alternate Flow: </td>
@@ -163,7 +166,7 @@ User presses save</td>
 </table>
 
 
-# Use Case 4 (US 01.05.01, US 01.06.01)
+# Use Case 5 (US 01.05.01, US 01.06.01)
 
 <table>
   <tr>
@@ -184,7 +187,7 @@ User presses save</td>
   </tr>
   <tr>
     <td>Precondition:</td>
-    <td>Claim must be created by the claimant, user must be viewing claim and claim must be in an editable state</td>
+    <td> Claim must be created by the claimant, user must be viewing claim and claim must be in an editable state</td>
   </tr>
   <tr>
     <td>Postcondition:</td>
@@ -192,10 +195,11 @@ User presses save</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>User is prompted to delete
-User presses accept
-Claim is deleted
-User is redirected to the list of claims</td>
+    <td>
+1. User is prompted to delete
+2. User presses accept
+3. Claim is deleted
+4. User is redirected to the list of claims</td>
   </tr>
   <tr>
     <td>Alternate Flow: </td>
@@ -204,7 +208,7 @@ User is redirected to the list of claims</td>
 </table>
 
 
-# Use Case 5 (US 02.01.01, US 02.01.01)
+# Use Case 6 (US 02.01.01, US 02.01.01)
 
 <table>
   <tr>
@@ -233,15 +237,16 @@ User is redirected to the list of claims</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>App opens and displays all of the claims created by the claimant
-The claims are sorted by decreasing start date.
-All of the information related to the claim is displayed
-User scrolls</td>
+    <td>
+1. App opens and displays all of the claims created by the claimant
+2. The claims are sorted by decreasing start date.
+3. All of the information related to the claim is displayed
+4. User scrolls</td>
   </tr>
 </table>
 
 
-# Use Case 6
+# Use Case 7
 
 <table>
   <tr>
@@ -270,14 +275,15 @@ User scrolls</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>The system presents two tabs, one for approver and one for claimant.
-The user slides their screen to select the tab they want
-The system shows options corresponding to the users current role currently</td>
+    <td>
+1. The system presents two tabs, one for approver and one for claimant.
+2. The user slides their screen to select the tab they want
+3. The system shows options corresponding to the users current role currently</td>
   </tr>
 </table>
 
 
-# Use Case 6 (US 03.01.01)
+# Use Case 8 (US 03.01.01)
 
 <table>
   <tr>
@@ -306,9 +312,10 @@ The system shows options corresponding to the users current role currently</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>User is given a text input
-User types the name of the tag(s) or selects from the list
-User saves</td>
+    <td>
+1. User is given a text input
+2. User types the name of the tag(s) or selects from the list
+3. User saves</td>
   </tr>
   <tr>
     <td>Alternate Flow:</td>
@@ -317,7 +324,7 @@ User saves</td>
 </table>
 
 
-# Use Case 7 (US 04.01.01, US 04.02.01, US 04.03.01, US 04.08.01)
+# Use Case 9 (US 04.01.01, US 04.02.01, US 04.03.01, US 04.08.01)
 
 <table>
   <tr>
@@ -346,9 +353,10 @@ User saves</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>App displays input field for date, category (one of the finite list), currency (also small list), description and amount.
-User inputs fields
-User presses save
+    <td>
+1. App displays input field for date, category (one of the finite list), currency (also small list), description and amount.
+2. User inputs fields
+3. User presses save
 </td>
   </tr>
   <tr>
@@ -358,7 +366,7 @@ User presses save
 </table>
 
 
-# Use Case 9 (US 03.03.01)
+# Use Case 10 (US 03.03.01)
 
 <table>
   <tr>
@@ -387,17 +395,18 @@ User presses save
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>Keyboard appears
-User starts typing filter
-Clicks autocompleted filter
-Repeats until finished
-Presses done
-Go back to filter button to remove by pressing backspace or the x</td>
+    <td>
+1. Keyboard appears
+2. User starts typing filter
+3. Clicks autocompleted filter
+4. Repeats until finished
+5. User presses done
+6. Go back to filter button to remove by pressing backspace or the x</td>
   </tr>
 </table>
 
 
-# Use Case 10 (US 03.02.01)
+# Use Case 11 (US 03.02.01)
 
 <table>
   <tr>
@@ -426,15 +435,16 @@ Go back to filter button to remove by pressing backspace or the x</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>User is presented with list of tags
-User can press the plus button to create a new tag by simply typing in the tag name
-Tag is listed
-User pressed the dots to edit the tag
-Dialog appears
-User edits name
-Dialog disappears
-User presses dots again to delete
-Tag is deleted</td>
+    <td>
+1. User is presented with list of tags
+2. User can press the plus button to create a new tag by simply typing in the tag name
+3. Tag is listed
+4. User pressed the dots to edit the tag
+5. Dialog appears
+6. User edits name
+7. Dialog disappears
+8. User presses dots again to delete
+9. Tag is deleted</td>
   </tr>
   <tr>
     <td>Exception Flow:</td>
@@ -443,7 +453,7 @@ Tag is deleted</td>
 </table>
 
 
-# Use Case 11 (US 06.01.01, US 06.04.01)
+# Use Case 12 (US 06.01.01, US 06.04.01)
 
 <table>
   <tr>
@@ -472,9 +482,10 @@ Tag is deleted</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>User is presented with camera app
-User takes picture
-User is redirected back to our app</td>
+    <td>
+1. User is presented with camera app
+2. User takes picture
+3. User is redirected back to our app</td>
   </tr>
   <tr>
     <td>Exception Flow:</td>
@@ -483,7 +494,7 @@ User is redirected back to our app</td>
 </table>
 
 
-# Use Case 11 (US 06.01.01, US 06.04.01)
+# Use Case 13 (US 06.01.01, US 06.04.01)
 
 <table>
   <tr>
@@ -512,12 +523,12 @@ User is redirected back to our app</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>User presses delete button from edit expense view</td>
+    <td>1. User presses delete button from edit expense view</td>
   </tr>
 </table>
 
 
-# Use Case 12 (US 09.01.01)
+# Use Case 14 (US 09.01.01)
 
 <table>
   <tr>
@@ -546,13 +557,13 @@ User is redirected back to our app</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>User is toasted that they are not connected to the internet so the claim is saved locally
+    <td>1. User is toasted that they are not connected to the internet so the claim is saved locally
 When the user reconnects the data is pushed to the server and the user is toasted again</td>
   </tr>
 </table>
 
 
-# Use Case SOMETHING (US 4.01.01-4.04.01)
+# Use Case 15 (US 4.01.01-4.04.01)
 
 <table>
   <tr>
@@ -581,10 +592,10 @@ When the user reconnects the data is pushed to the server and the user is toaste
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>The system prompts the user with all of the data entries for an expense, including the date the expense was incurred, a category, a textual description, amount spent, unit of currency, and the option to flag the expense as being incomplete.
-The user inputs the data that they have available.
-The system rejects all invalid inputs. Currency is one of CAD, USD, EUR, GBP, CHF, JPY, or CNY. Category is one of airfare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
-The user hits save</td>
+    <td>1. The system prompts the user with all of the data entries for an expense, including the date the expense was incurred, a category, a textual description, amount spent, unit of currency, and the option to flag the expense as being incomplete.
+2. The user inputs the data that they have available.
+3. The system rejects all invalid inputs. Currency is one of CAD, USD, EUR, GBP, CHF, JPY, or CNY. Category is one of airfare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
+4. The user hits save</td>
   </tr>
   <tr>
     <td>Exception flow:</td>
@@ -593,7 +604,7 @@ The user hits save</td>
 </table>
 
 
-# Use Case SOMETHING (US 04.05.01, US 06.02.01, 08.05.01)
+# Use Case 16 (US 04.05.01, US 06.02.01, 08.05.01)
 
 <table>
   <tr>
@@ -622,14 +633,14 @@ The user hits save</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>User clicks on a claim on the list
-System displays all of the information related to that claim including a picture of the receipt
-System displays any options that that user has.</td>
+    <td>1. User clicks on a claim on the list
+2. System displays all of the information related to that claim including a picture of the receipt
+3. System displays any options that that user has.</td>
   </tr>
 </table>
 
 
-# Use Case SOMETHING (US 4.06.01)
+# Use Case 17 (US 4.06.01)
 
 <table>
   <tr>
@@ -658,11 +669,11 @@ System displays any options that that user has.</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>The system prompts the user with all of the data entries for an expense, including the date the expense was incurred, a category, a textual description, amount spent, unit of currency, and the option to flag the expense as being incomplete.
-The system fills out all inputs that have already been entered
-The user inputs the data that they have available.
-The system rejects all invalid inputs. Currency is one of CAD, USD, EUR, GBP, CHF, JPY, or CNY. Category is one of airfare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
-The user hits save</td>
+    <td>1. The system prompts the user with all of the data entries for an expense, including the date the expense was incurred, a category, a textual description, amount spent, unit of currency, and the option to flag the expense as being incomplete.
+2. The system fills out all inputs that have already been entered
+3. The user inputs the data that they have available.
+4. The system rejects all invalid inputs. Currency is one of CAD, USD, EUR, GBP, CHF, JPY, or CNY. Category is one of airfare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
+5. The user hits save</td>
   </tr>
   <tr>
     <td>Exception flow:</td>
@@ -671,7 +682,7 @@ The user hits save</td>
 </table>
 
 
-# Use Case SOMETHING (US 4.07.01)
+# Use Case 18 (US 4.07.01)
 
 <table>
   <tr>
@@ -700,8 +711,8 @@ The user hits save</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>System will prompt the user to confirm that they want to delete the item.
-User enters yes</td>
+    <td>1. System will prompt the user to confirm that they want to delete the item.
+2. User enters yes</td>
   </tr>
   <tr>
     <td>Exception flow:</td>
@@ -710,7 +721,7 @@ User enters yes</td>
 </table>
 
 
-# Use Case ? (US 05.01.01, 08.04.01)
+# Use Case 19 (US 05.01.01, 08.04.01)
 
 <table>
   <tr>
@@ -739,13 +750,14 @@ User enters yes</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>User presses the display expenses button
-User is directed to an expense list</td>
+    <td>
+1. User presses the display expenses button
+2. User is directed to an expense list</td>
   </tr>
 </table>
 
 
-# Use Case ? (US 07.01.01, US 07.02.01)
+# Use Case 20 (US 07.01.01, US 07.02.01)
 
 <table>
   <tr>
@@ -774,11 +786,12 @@ User is directed to an expense list</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>Claimant presses the submit claim button.
-Claimant is prompted to confirm the claim submission.
-Claimant presses the confirmation button.
-Claim is submitted.
-Claimant can no longer change the information in the claim but can modify its tag information.</td>
+    <td>
+1. Claimant presses the submit claim button.
+2. Claimant is prompted to confirm the claim submission.
+3. Claimant presses the confirmation button.
+4. Claim is submitted.
+5. Claimant can no longer change the information in the claim but can modify its tag information.</td>
   </tr>
   <tr>
     <td>Alternate Flow: </td>
@@ -790,7 +803,7 @@ Claimant can no longer change the information in the claim but can modify its ta
 </table>
 
 
-# Use Case ? (US 07.03.01)
+# Use Case 21 (US 07.03.01)
 
 <table>
   <tr>
@@ -819,15 +832,16 @@ Claimant can no longer change the information in the claim but can modify its ta
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>Claimant submits a claim.
-The claim is not approved and returned to the claimant.
-The returned claim is denoted by the status of ‘returned’.
-The user is permitted to change the information of the returned claim.</td>
+    <td>
+1. Claimant submits a claim.
+2. The claim is not approved and returned to the claimant.
+3. The returned claim is denoted by the status of ‘returned’.
+4. The user is permitted to change the information of the returned claim.</td>
   </tr>
 </table>
 
 
-# Use Case ? (US 07.04.01)
+# Use Case 22 (US 07.04.01)
 
 <table>
   <tr>
@@ -856,15 +870,16 @@ The user is permitted to change the information of the returned claim.</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>Claimant submits a claim.
-The claim is approved and returned to the claimant.
-The returned claim is denoted by the status of ‘approved’.
-Other than modifying the tag information of the approved claim, the claimant is not permitted any further changes to the claim.</td>
+    <td>
+1. Claimant submits a claim.
+2. The claim is approved and returned to the claimant.
+3. The returned claim is denoted by the status of ‘approved’.
+4. Other than modifying the tag information of the approved claim, the claimant is not permitted any further changes to the claim.</td>
   </tr>
 </table>
 
 
-# Use Case ? (US 07.05.01)
+# Use Case 23 (US 07.05.01)
 
 <table>
   <tr>
@@ -893,15 +908,16 @@ Other than modifying the tag information of the approved claim, the claimant is 
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>A claimant submitted claim has been returned to the claimant as either ‘returned’ or ‘approved’.
-Claimant presses the returned claim.
-Claimant is directed to the claim details screen of the returned claim.
-Claimant can see any comments an approver has made for the returned claim and can see the approver’s name.</td>
+    <td>
+1. A claimant submitted claim has been returned to the claimant as either ‘returned’ or ‘approved’.
+2. Claimant presses the returned claim.
+3. Claimant is directed to the claim details screen of the returned claim.
+4. Claimant can see any comments an approver has made for the returned claim and can see the approver’s name.</td>
   </tr>
 </table>
 
 
-# Use Case ? (US 08.01.01-08.03.01)
+# Use Case 24 (US 08.01.01-08.03.01)
 
 <table>
   <tr>
@@ -930,14 +946,15 @@ Claimant can see any comments an approver has made for the returned claim and ca
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>App opens and displays all of the claims submitted by individuals other than the approver
-The claims are sorted by increasing start date.
-All of the information related to the claim is displayed</td>
+    <td>
+1. App opens and displays all of the claims submitted by individuals other than the approver
+2. The claims are sorted by increasing start date.
+3. All of the information related to the claim is displayed</td>
   </tr>
 </table>
 
 
-# Use Case ? (US 08.06.01)
+# Use Case 25 (US 08.06.01)
 
 <table>
   <tr>
@@ -966,10 +983,11 @@ All of the information related to the claim is displayed</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>System asks approver to enter a comment
-Approver enters comment
-Approver presses the confirm button
-System adds comment to claim
+    <td>
+1. System asks approver to enter a comment
+2. Approver enters comment
+3. Approver presses the confirm button
+4. System adds comment to claim
 </td>
   </tr>
   <tr>
@@ -979,7 +997,7 @@ System adds comment to claim
 </table>
 
 
-# Use Case ? (US 08.07.01)
+# Use Case 26 (US 08.07.01)
 
 <table>
   <tr>
@@ -1008,10 +1026,11 @@ System adds comment to claim
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>System asks approver to enters an optional comment
-Approver enters a comment if they have one
-Approver presses the confirm button
-System adds comment to claim
+    <td>
+1. System asks approver to enters an optional comment
+2. Approver enters a comment if they have one
+3. Approver presses the confirm button
+4. System adds comment to claim
 </td>
   </tr>
   <tr>
@@ -1021,7 +1040,7 @@ System adds comment to claim
 </table>
 
 
-# Use Case ? (US 08.08.01)
+# Use Case 27 (US 08.08.01)
 
 <table>
   <tr>
@@ -1050,10 +1069,11 @@ System adds comment to claim
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>System asks approver to enters an optional comment
-Approver enters a comment if they have one
-Approver presses the confirm button
-System adds comment to claim
+    <td>
+1. System asks approver to enters an optional comment
+2. Approver enters a comment if they have one
+3. Approver presses the confirm button
+4. System adds comment to claim
 </td>
   </tr>
   <tr>
