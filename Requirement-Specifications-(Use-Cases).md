@@ -75,7 +75,7 @@
     <td>
 1. Input fields for claim details
 2. User fills in their start date of travel, end date of travel, destinations and reasons for destinations
-3.User presses save</td>
+3. User presses save</td>
   </tr>
   <tr>
     <td>Alternate flow:</td>
