@@ -37,7 +37,7 @@ Trigger: Press delete button
 Precondition: Claimant wants to delete expense claim, and they may also edit the claim  
 Postcondition: The deleted claim is no longer listed, and all of its expense items are removed  
 **Basic Flow:**  
-1. System asks to confirm that the user wants to delete the claim  
+1. The system asks to confirm that the user wants to delete the claim  
 2. User enters yes  
 3. System permanently deletes the claim, and its expense items  
 
