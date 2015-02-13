@@ -5,6 +5,7 @@
 * Part 5 (Final) - April 7 
 
 ## Internal Deadlines:  
+All of these are located in the issue tracker    
 **Feb 23 - OOA/D**  
 **Mar 2 - Login Screen, Tag Screen, Models:** 1.01, 1.02, 3.01, 3.02, 4.01-4.04  
 **Mar 9 - Fully Viewable, Not Editable:** 1.03, 2.01, 2.02, 3.03, 4.05, 5.01, 6.01, 6.02  
