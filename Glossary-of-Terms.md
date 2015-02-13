@@ -8,3 +8,6 @@
 * Expense - An object with a name, the date of expense, the category of expense, a textual description as well as amount spent with a specific currency. Also has an optional receipt photograph.  
 * Tag - An alphanumeric string that can be attached to a claim for use in sorting of claims  
 * Receipt - A photo taken of the physical receipt that can be attached to a specific expense item.
+
+**Information Links:**
+* http://mashable.com/2010/12/30/expense-reports-iphone-apps/
