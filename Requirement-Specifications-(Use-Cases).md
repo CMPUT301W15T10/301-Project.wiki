@@ -1082,3 +1082,4 @@ When the user reconnects the data is pushed to the server and the user is toaste
   </tr>
 </table>  
 
+Junit tests are located in the test package in the code section. 
