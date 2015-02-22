@@ -506,7 +506,7 @@
 </table>
 
 
-# Use Case 13 (US 06.01.01, US 06.04.01)
+# Use Case 13 (US 06.03.01)
 
 <table>
   <tr>
