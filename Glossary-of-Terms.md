@@ -1,12 +1,12 @@
 **Users:**  
 * Claimant -  Adds and manages expense claims to be submitted for approval. Can view the status of the claim and resubmit a claim if it is returned by an approver.  
-* Approver - Views claims that have been submitted for approval and the user that submitted them. Can either return or approve the claim's status along with giving a comment to the claimant.
+* Approver - Views claims that have been submitted for approval along with the claimant's name. Decides if the claim will be approved or returned to the claimant for additional information.
 
 
 **General Terms:**  
-* Claim - An object that has a name, start and end date, destinations of travel, reason for travel, status, associated tags, list of expense items and total currencies   
-* Expense - An object with a name, the date of expense, the category of expense, a textual description as well as amount spent with a specific currency.
-* Tag - An alphanumeric string that can be attached to a claim for use in sorting of claims  
+* Claim - An object that is created by a claimant in order to keep track of expenses incurred during a trip. Contains specific information about details of that trip, individual expenses as well as summaries for all the expenses in a claim.
+* Expense - An object that is created within a claim about a specific expense. Contains details about that specific expense as well as an optional receipt.
+* Tag - An alphanumeric string that can be attached to a claim for use in sorting of claims.
 * Receipt - A photo taken of the physical receipt that can be attached to a specific expense item.
 
 **Information Links:**
