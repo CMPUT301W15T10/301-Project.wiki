@@ -27,18 +27,22 @@
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>
-1. User presses the application’s icon in the app directory  
-2. User is prompted to enter their name   
-3. User presses the sign-in button   
-4. User is directed to the claims list screen</td>
+    <td> 
+       
+       1. User presses the application’s icon in the app directory  <br>
+       2. User is prompted to enter their name <br>
+       3. User presses the sign-in button <br>
+       4. User is directed to the claims list screen   
+        
+     </td>
   </tr>
   <tr>
     <td>Alternate Flow: </td>
     <td>
-2.a  User does not enter a name
-3.a  User presses the sign-in button
-4.a  User is not directed to the claims list screen and remains on the sign-in screen</td>
+        2.a  User does not enter a name <br>
+        3.a  User presses the sign-in button<br>
+        4.a  User is not directed to the claims list screen and remains on the sign-in screen
+    </td>
   </tr>
 </table>
 
@@ -73,15 +77,18 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. Input fields for claim details
-2. User fills in their start date of travel, end date of travel, destinations and reasons for destinations
-3. User presses save</td>
+       1. Input fields for claim details<br>
+       2. User fills in their start date of travel, end date of travel, destinations and reasons for destinations<br>
+       3. User presses save
+    </td>
   </tr>
   <tr>
     <td>Alternate flow:</td>
-    <td>2.b     User is informed of invalid input upon entry
-3.b     User input invalid data, redirected back to 1
-1-3.a  User cancels request. Use case ends</td>
+    <td>
+        2.b User is informed of invalid input upon entry<br>
+        3.b User input invalid data, redirected back to 1<br>
+        1-3.a User cancels request. Use case ends
+    </td>
   </tr>
 </table>
 
@@ -116,9 +123,10 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. User presses a claim from the list
-2. Claim is displayed
-3. User reviews and exits by hitting back once finished reviewing</td>
+       1. User presses a claim from the list<br>
+       2. Claim is displayed<br>
+       3. User reviews and exits by hitting back once finished reviewing
+    </td>
   </tr>
 </table>
 
@@ -153,15 +161,18 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. App displays an edit claim screen
-2. User applies edits to fields
-3. User presses save</td>
+       1. App displays an edit claim screen<br>
+       2. User applies edits to fields<br>
+       3. User presses save
+    </td>
   </tr>
   <tr>
     <td>Alternate Flow: </td>
-    <td>2.b     User is informed of invalid input upon entry
-3.b     User input invalid data, redirected back to 1
-1-3.a  User cancels request. Use case ends</td>
+    <td>
+        2.b User is informed of invalid input upon entry<br>
+        3.b User input invalid data, redirected back to 1<br>
+        1-3.a User cancels request. Use case ends
+    </td>
   </tr>
 </table>
 
@@ -196,10 +207,11 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. User is prompted to delete
-2. User presses accept
-3. Claim is deleted
-4. User is redirected to the list of claims</td>
+        1. User is prompted to delete<br>
+        2. User presses accept<br>
+        3. Claim is deleted<br>
+        4. User is redirected to the list of claims
+    </td>
   </tr>
   <tr>
     <td>Alternate Flow: </td>
@@ -238,9 +250,9 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. App opens and displays all of the claims created by the claimant
-2. The claims are sorted by decreasing start date.
-3. All of the information related to the claim is displayed
+1. App opens and displays all of the claims created by the claimant<br>
+2. The claims are sorted by decreasing start date.<br>
+3. All of the information related to the claim is displayed<br>
 4. User scrolls</td>
   </tr>
 </table>
@@ -276,8 +288,8 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. The system presents two tabs, one for approver and one for claimant.
-2. The user slides their screen to select the tab they want
+1. The system presents two tabs, one for approver and one for claimant.<br>
+2. The user slides their screen to select the tab they want<br>
 3. The system shows options corresponding to the users current role currently</td>
   </tr>
 </table>
@@ -313,8 +325,8 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. User is given a text input
-2. User types the name of the tag(s) or selects from the list
+1. User is given a text input<br>
+2. User types the name of the tag(s) or selects from the list<br>
 3. User saves</td>
   </tr>
   <tr>
@@ -354,8 +366,8 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. App displays input field for date, category (one of the finite list), currency (also small list), description and amount.
-2. User inputs fields
+1. App displays input field for date, category (one of the finite list), currency (also small list), description and amount.<br>
+2. User inputs fields<br>
 3. User presses save
 </td>
   </tr>
@@ -396,11 +408,11 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. Keyboard appears
-2. User starts typing filter
-3. Clicks autocompleted filter
-4. Repeats until finished
-5. User presses done
+1. Keyboard appears<br>
+2. User starts typing filter<br>
+3. Clicks auto completed filter<br>
+4. Repeats until finished<br>
+5. User presses done<br>
 6. Go back to filter button to remove by pressing backspace or the x</td>
   </tr>
 </table>
@@ -436,14 +448,14 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. User is presented with list of tags
-2. User can press the plus button to create a new tag by simply typing in the tag name
-3. Tag is listed
-4. User pressed the dots to edit the tag
-5. Dialog appears
-6. User edits name
-7. Dialog disappears
-8. User presses dots again to delete
+1. User is presented with list of tags<br>
+2. User can press the plus button to create a new tag by simply typing in the tag name<br>
+3. Tag is listed<br>
+4. User pressed the dots to edit the tag<br>
+5. Dialog appears<br>
+6. User edits name<br>
+7. Dialog disappears<br>
+8. User presses dots again to delete<br>
 9. Tag is deleted</td>
   </tr>
   <tr>
@@ -483,8 +495,8 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. User is presented with camera app
-2. User takes picture
+1. User is presented with camera app<br>
+2. User takes picture<br>
 3. User is redirected back to our app</td>
   </tr>
   <tr>
@@ -592,9 +604,9 @@ When the user reconnects the data is pushed to the server and the user is toaste
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>1. The system prompts the user with all of the data entries for an expense, including the date the expense was incurred, a category, a textual description, amount spent, unit of currency, and the option to flag the expense as being incomplete.
-2. The user inputs the data that they have available.
-3. The system rejects all invalid inputs. Currency is one of CAD, USD, EUR, GBP, CHF, JPY, or CNY. Category is one of airfare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
+    <td>1. The system prompts the user with all of the data entries for an expense, including the date the expense was incurred, a category, a textual description, amount spent, unit of currency, and the option to flag the expense as being incomplete.<br>
+2. The user inputs the data that they have available.<br>
+3. The system rejects all invalid inputs. Currency is one of CAD, USD, EUR, GBP, CHF, JPY, or CNY. Category is one of airfare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.<br>
 4. The user hits save</td>
   </tr>
   <tr>
@@ -633,8 +645,8 @@ When the user reconnects the data is pushed to the server and the user is toaste
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>1. User clicks on a claim on the list
-2. System displays all of the information related to that claim including a picture of the receipt
+    <td>1. User clicks on a claim on the list<br>
+2. System displays all of the information related to that claim including a picture of the receipt<br>
 3. System displays any options that that user has.</td>
   </tr>
 </table>
@@ -669,10 +681,10 @@ When the user reconnects the data is pushed to the server and the user is toaste
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>1. The system prompts the user with all of the data entries for an expense, including the date the expense was incurred, a category, a textual description, amount spent, unit of currency, and the option to flag the expense as being incomplete.
-2. The system fills out all inputs that have already been entered
-3. The user inputs the data that they have available.
-4. The system rejects all invalid inputs. Currency is one of CAD, USD, EUR, GBP, CHF, JPY, or CNY. Category is one of airfare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
+    <td>1. The system prompts the user with all of the data entries for an expense, including the date the expense was incurred, a category, a textual description, amount spent, unit of currency, and the option to flag the expense as being incomplete.<br>
+2. The system fills out all inputs that have already been entered<br>
+3. The user inputs the data that they have available.<br>
+4. The system rejects all invalid inputs. Currency is one of CAD, USD, EUR, GBP, CHF, JPY, or CNY. Category is one of airfare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.<br>
 5. The user hits save</td>
   </tr>
   <tr>
@@ -711,7 +723,7 @@ When the user reconnects the data is pushed to the server and the user is toaste
   </tr>
   <tr>
     <td>Basic Flow:</td>
-    <td>1. System will prompt the user to confirm that they want to delete the item.
+    <td>1. System will prompt the user to confirm that they want to delete the item.<br>
 2. User enters yes</td>
   </tr>
   <tr>
@@ -751,7 +763,7 @@ When the user reconnects the data is pushed to the server and the user is toaste
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. User presses the display expenses button
+1. User presses the display expenses button<br>
 2. User is directed to an expense list</td>
   </tr>
 </table>
@@ -787,17 +799,17 @@ When the user reconnects the data is pushed to the server and the user is toaste
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. Claimant presses the submit claim button.
-2. Claimant is prompted to confirm the claim submission.
-3. Claimant presses the confirmation button.
-4. Claim is submitted.
+1. Claimant presses the submit claim button.<br>
+2. Claimant is prompted to confirm the claim submission.<br>
+3. Claimant presses the confirmation button.<br>
+4. Claim is submitted.<br>
 5. Claimant can no longer change the information in the claim but can modify its tag information.</td>
   </tr>
   <tr>
     <td>Alternate Flow: </td>
-    <td>3.a     Claimant presses the confirmation button but there are claim detail fields that are empty and/or incomplete expense items in the claim.
-4.a     Claimant is informed that all there are empty claim detail fields and/or incomplete expense items in the claim and that all detail fields must be filled and expenses completed before the claim can be submitted. Claim is not submitted.
-3b.    Claimant presses the decline claim submission button.
+    <td>3.a     Claimant presses the confirmation button but there are claim detail fields that are empty and/or incomplete expense items in the claim.<br>
+4.a     Claimant is informed that all there are empty claim detail fields and/or incomplete expense items in the claim and that all detail fields must be filled and expenses completed before the claim can be submitted. Claim is not submitted.<br>
+3b.    Claimant presses the decline claim submission button.<br>
 4b.    Claim is not submitted. </td>
   </tr>
 </table>
@@ -833,9 +845,9 @@ When the user reconnects the data is pushed to the server and the user is toaste
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. Claimant submits a claim.
-2. The claim is not approved and returned to the claimant.
-3. The returned claim is denoted by the status of ‘returned’.
+1. Claimant submits a claim.<br>
+2. The claim is not approved and returned to the claimant.<br>
+3. The returned claim is denoted by the status of ‘returned’.<br>
 4. The user is permitted to change the information of the returned claim.</td>
   </tr>
 </table>
@@ -871,9 +883,9 @@ When the user reconnects the data is pushed to the server and the user is toaste
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. Claimant submits a claim.
-2. The claim is approved and returned to the claimant.
-3. The returned claim is denoted by the status of ‘approved’.
+1. Claimant submits a claim.<br>
+2. The claim is approved and returned to the claimant.<br>
+3. The returned claim is denoted by the status of ‘approved’.<br>
 4. Other than modifying the tag information of the approved claim, the claimant is not permitted any further changes to the claim.</td>
   </tr>
 </table>
@@ -909,9 +921,9 @@ When the user reconnects the data is pushed to the server and the user is toaste
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. A claimant submitted claim has been returned to the claimant as either ‘returned’ or ‘approved’.
-2. Claimant presses the returned claim.
-3. Claimant is directed to the claim details screen of the returned claim.
+1. A claimant submitted claim has been returned to the claimant as either ‘returned’ or ‘approved’.<br>
+2. Claimant presses the returned claim.<br>
+3. Claimant is directed to the claim details screen of the returned claim.<br>
 4. Claimant can see any comments an approver has made for the returned claim and can see the approver’s name.</td>
   </tr>
 </table>
@@ -947,8 +959,8 @@ When the user reconnects the data is pushed to the server and the user is toaste
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. App opens and displays all of the claims submitted by individuals other than the approver
-2. The claims are sorted by increasing start date.
+1. App opens and displays all of the claims submitted by individuals other than the approver<br>
+2. The claims are sorted by increasing start date.<br>
 3. All of the information related to the claim is displayed</td>
   </tr>
 </table>
@@ -984,9 +996,9 @@ When the user reconnects the data is pushed to the server and the user is toaste
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. System asks approver to enter a comment
-2. Approver enters comment
-3. Approver presses the confirm button
+1. System asks approver to enter a comment<br>
+2. Approver enters comment<br>
+3. Approver presses the confirm button<br>
 4. System adds comment to claim
 </td>
   </tr>
@@ -1027,9 +1039,9 @@ When the user reconnects the data is pushed to the server and the user is toaste
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. System asks approver to enters an optional comment
-2. Approver enters a comment if they have one
-3. Approver presses the confirm button
+1. System asks approver to enters an optional comment<br>
+2. Approver enters a comment if they have one<br>
+3. Approver presses the confirm button<br>
 4. System adds comment to claim
 </td>
   </tr>
@@ -1070,9 +1082,9 @@ When the user reconnects the data is pushed to the server and the user is toaste
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. System asks approver to enters an optional comment
-2. Approver enters a comment if they have one
-3. Approver presses the confirm button
+1. System asks approver to enters an optional comment<br>
+2. Approver enters a comment if they have one<br>
+3. Approver presses the confirm button<br>
 4. System adds comment to claim
 </td>
   </tr>
