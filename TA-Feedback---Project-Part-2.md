@@ -56,7 +56,7 @@ Mostly good, needs a bit more commenting, misses some parts of the app.
 Good job
 
 ### bad
- * Your milestones are a bit confusing. Why is there a Project Part 4 with no tickets?
+ * Your milestones are a bit confusing. Why is there a Project Part 4 with no tickets? **(Revised, bundled that milestone in with the beta milestone)**
 
 ### good
  * the page on the wiki provides some good cursory information
@@ -67,7 +67,7 @@ Good job
 
 ### bad
 
- * Some terms are defined a bit more technically than I wanted (Claim, Expense)
+ * Some terms are defined a bit more technically than I wanted (Claim, Expense) **(Revised, redefined for clarity)**
  * more links would be nice
 
 ### good
