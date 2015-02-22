@@ -1,4 +1,4 @@
-# Use Case 1 (US 01.05.01, US 01.06.01)
+# Use Case 1
 
 <table>
   <tr>
