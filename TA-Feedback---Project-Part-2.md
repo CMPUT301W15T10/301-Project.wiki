@@ -5,9 +5,9 @@ impacted your mark.
 
 ### misc
 
- *  Why is there a page called rough work on user cases? This wiki is also a git repository, so there is no need to store old work. You can always go back in time and get it if needed.
+ *  Why is there a page called rough work on user cases? This wiki is also a git repository, so there is no need to store old work. You can always go back in time and get it if needed. (revised deleted it)
  *  flow steps should relate to actors, etc. eg. System displays expenses sorted ascending by date
- *  flow is not properly formatted :(
+ *  flow is not properly formatted :(  (revised)
  *  needs to be a bit more formal. Eg. "needs a claim," "repeats until finished" (repeats which steps?) "user presses tag button" without a pre-condition, where are we?
 
 ### good
@@ -20,11 +20,11 @@ impacted your mark.
 ### bad
 
  *  Most use cases don't have tests.
- *  Use cases and user stories do not line up? Eg. Use Case 1 covers US01.05.01 and US01.06.01, but neither of those are even related to that use case?
+ *  Use cases and user stories do not line up? Eg. Use Case 1 covers US01.05.01 and US01.06.01, but neither of those are even related to that use case? (revised use case 1)
  *  Some use cases are missing exceptions/alternate flow eg. UC6: what if there are no claims?
- *  simple mistakes, eg. UC6 lists US02.01.01, should be both US02.* stories
+ *  simple mistakes, eg. UC6 lists US02.01.01, should be both US02.* stories (revised)
  *  UC11 should be split into three use cases. It is not a reasonable use case that a user adds a tag, edits it, then deletes it. Why would someone do that?
- *  did not cover all use cases (no US06.03.01). But you were close!
+ *  did not cover all use cases (no US06.03.01). But you were close! (revised, mislabeled a use case)
 
 
 
