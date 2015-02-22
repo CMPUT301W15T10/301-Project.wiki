@@ -114,7 +114,7 @@
   </tr>
   <tr>
     <td>Precondition:</td>
-    <td>Claim to view must exist</td>
+    <td>One or more claims have been created by the user. These claims are therefore available for review by the user.</td>
   </tr>
   <tr>
     <td>Postcondition:</td>
