@@ -423,7 +423,7 @@
 <table>
   <tr>
     <td>Name:</td>
-    <td>Manage Tags</td>
+    <td>Create tag</td>
   </tr>
   <tr>
     <td>Actors:</td>
@@ -431,7 +431,7 @@
   </tr>
   <tr>
     <td>Goal:</td>
-    <td>Rename, delete or add new tags</td>
+    <td>Add new tags</td>
   </tr>
   <tr>
     <td>Trigger:</td>
@@ -443,24 +443,19 @@
   </tr>
   <tr>
     <td>Postcondition:</td>
-    <td>New tags are added, tags are deleted or their names changed</td>
+    <td>New tags are added</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
     <td>
 1. User is presented with list of tags<br>
-2. User can press the plus button to create a new tag by simply typing in the tag name<br>
-3. Tag is listed<br>
-4. User pressed the dots to edit the tag<br>
-5. Dialog appears<br>
-6. User edits name<br>
-7. Dialog disappears<br>
-8. User presses dots again to delete<br>
-9. Tag is deleted</td>
+2. User presses the plus button <br>
+3. User types in the tag name<br>
+4. User presses accept<br>
   </tr>
   <tr>
     <td>Exception Flow:</td>
-    <td>4.a, 6.a     User aborts and dialog disappears</td>
+    <td>3.a     User aborts and dialog disappears</td>
   </tr>
 </table>
 
@@ -1093,5 +1088,86 @@ When the user reconnects the data is pushed to the server and the user is toaste
     <td>2-3a. Approver presses the cancel button</td>
   </tr>
 </table>  
+
+
+# Use Case 28 (US 03.02.01)
+
+<table>
+  <tr>
+    <td>Name:</td>
+    <td>Rename Tags</td>
+  </tr>
+  <tr>
+    <td>Actors:</td>
+    <td>Claimant</td>
+  </tr>
+  <tr>
+    <td>Goal:</td>
+    <td>Rename tag</td>
+  </tr>
+  <tr>
+    <td>Trigger:</td>
+    <td>User presses tag button</td>
+  </tr>
+  <tr>
+    <td>Precondition:</td>
+    <td>Tag exists</td>
+  </tr>
+  <tr>
+    <td>Postcondition:</td>
+    <td>Tag is renamed</td>
+  </tr>
+  <tr>
+    <td>Basic Flow:</td>
+    <td>
+1. User is presented with list of tags<br>
+2. User pressed the dots and then edit<br>
+3. Dialog appears<br>
+6. User edits name, presses accept<br>
+7. Dialog disappears<br>
+</td>
+  </tr>
+  <tr>
+    <td>Exception Flow:</td>
+    <td>6.a     User aborts and dialog disappears</td>
+  </tr>
+</table>
+
+# Use Case 29 (US 03.02.01)
+
+<table>
+  <tr>
+    <td>Name:</td>
+    <td>Delete Tag</td>
+  </tr>
+  <tr>
+    <td>Actors:</td>
+    <td>Claimant</td>
+  </tr>
+  <tr>
+    <td>Goal:</td>
+    <td>Delete tag</td>
+  </tr>
+  <tr>
+    <td>Trigger:</td>
+    <td>User presses tag button</td>
+  </tr>
+  <tr>
+    <td>Precondition:</td>
+    <td>Tag exists</td>
+  </tr>
+  <tr>
+    <td>Postcondition:</td>
+    <td>Tag is deleted</td>
+  </tr>
+  <tr>
+    <td>Basic Flow:</td>
+    <td>
+1. User is presented with list of tags<br>
+2. User pressed the dots then delete<br>
+3. Tag is deleted</td>
+  </tr>
+</table>
+
 
 Junit tests are located in the test package in the code section. 
