@@ -77,7 +77,7 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-       1. Input fields for claim details<br>
+       1. User fills out the input fields for claim details<br>
        2. User fills in their start date of travel, end date of travel, destinations and reasons for destinations<br>
        3. User presses save
     </td>
