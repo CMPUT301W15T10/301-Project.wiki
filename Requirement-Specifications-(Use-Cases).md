@@ -220,7 +220,7 @@
 </table>
 
 
-# Use Case 6 (US 02.01.01, US 02.01.01)
+# Use Case 6 (US 02.01.01, US 02.02.01)
 
 <table>
   <tr>
