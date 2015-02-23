@@ -38,11 +38,11 @@ Mostly good, needs a bit more commenting, misses some parts of the app.
 
 ### bad
 
- * each screen should have a title so that I can easily tell what it does
- * storyboard should have a title too
- * storyboard sequence is confusing. From the assignment: "provide one storyboard sequence for a non-trivial but coherent scenario of using your application" what is the coherent scenario?
- * what are the half-screens that are linked from some buttons? Are these modal windows? They should be described
- * The tag-typing thing that is described in the use cases is not actually shown in the mockups. How is a tag added to the claims?
+ * each screen should have a title so that I can easily tell what it does **(revised: all titled)**
+ * storyboard should have a title too **(revised: all titled)**
+ * storyboard sequence is confusing. From the assignment: "provide one storyboard sequence for a non-trivial but coherent scenario of using your application" what is the coherent scenario? **(revised: added Storyboard folder in Edited UI.)**
+ * what are the half-screens that are linked from some buttons? Are these modal windows? They should be described **(revised: added little labels as modal windows so anyone who views the mockups know.)**
+ * The tag-typing thing that is described in the use cases is not actually shown in the mockups. How is a tag added to the claims? **(Will discuss with Alex in Lab Thursday)**
 
 ### good
 
