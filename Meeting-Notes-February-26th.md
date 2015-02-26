@@ -12,7 +12,7 @@ Blockers:
 
 **Blaine**  
 Have done:    
-Going to do: 
+Going to do:  
 Blockers:   
 
 **William**  
