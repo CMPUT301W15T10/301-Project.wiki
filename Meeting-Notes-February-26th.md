@@ -1,4 +1,4 @@
-## Scrum ##
+## Stand-Up Meeting ##
 
 **Alex**  
 Have Done: Marked project part 2/3, talked to us about feedback       
