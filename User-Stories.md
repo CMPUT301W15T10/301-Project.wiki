@@ -16,7 +16,7 @@ US01.05.01
 As a claimant, I want to delete an expense claim while changes are allowed. **(Can delete, doesn't check)**  
 
 US01.06.01
-As a claimant, I want entered information to be remembered, so that I do not lose data.
+As a claimant, I want entered information to be remembered, so that I do not lose data. **(Done)**  
 
 **Expense Claims / Listing**
 
