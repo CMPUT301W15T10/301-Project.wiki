@@ -2,4 +2,4 @@
 
 ***
 
-![](https://github.com/CMPUT301W15T10/301-Project/blob/documentation/UML/ActivitySequence.png)
+![](https://github.com/CMPUT301W15T10/301-Project/blob/documentation/UML/ActivitySequence1.png)
