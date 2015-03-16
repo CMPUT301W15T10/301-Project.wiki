@@ -10,10 +10,10 @@ US01.03.01
 As a claimant, I want to view an expense claim and its details. **(Mostly done)**  
 
 US01.04.01
-As a claimant, I want to edit an expense claim while changes are allowed. **(Can edit, does not check allowable)**  
+As a claimant, I want to edit an expense claim while changes are allowed. **(Done)**  
 
 US01.05.01
-As a claimant, I want to delete an expense claim while changes are allowed. **(Can delete, doesn't check)**  
+As a claimant, I want to delete an expense claim while changes are allowed. **(Done)**  
 
 US01.06.01
 As a claimant, I want entered information to be remembered, so that I do not lose data. **(Done)**  
@@ -55,7 +55,7 @@ US04.05.01
 As a claimant, I want to view an expense item and its details. **(Done)**  
 
 US04.06.01
-As a claimant, I want to edit an expense item while changes are allowed. **(Done, does not check allowable)**  
+As a claimant, I want to edit an expense item while changes are allowed. **(Done)**  
 
 US04.07.01
 As a claimant, I want to delete an expense item while changes are allowed.
@@ -85,7 +85,7 @@ As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
 **Expense Claims / Statuses**
 
 US07.01.01
-As a claimant, I want to submit an expense claim for approval, denoting the claim status as submitted, with no further changes allowed by me to the claim information (except the tags).
+As a claimant, I want to submit an expense claim for approval, denoting the claim status as submitted, with no further changes allowed by me to the claim information (except the tags). **(Done)**  
 
 US07.02.01
 As a claimant, I want a visual warning when trying to submit an expense claim when there are fields with missing values or there are any incompleteness indicators on the expense items. **(Done)**  
