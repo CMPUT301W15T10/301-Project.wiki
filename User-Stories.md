@@ -7,13 +7,13 @@ US01.02.01
 As a claimant, I want an expense claim to record one or more destinations of travel and an associated reason for travel to each destination. **(Done)**  
 
 US01.03.01
-As a claimant, I want to view an expense claim and its details. 
+As a claimant, I want to view an expense claim and its details. **(Mostly done)**  
 
 US01.04.01
-As a claimant, I want to edit an expense claim while changes are allowed.
+As a claimant, I want to edit an expense claim while changes are allowed. **(Can edit, does not check allowable)**  
 
 US01.05.01
-As a claimant, I want to delete an expense claim while changes are allowed.
+As a claimant, I want to delete an expense claim while changes are allowed. **(Can delete, doesn't check)**  
 
 US01.06.01
 As a claimant, I want entered information to be remembered, so that I do not lose data.
@@ -21,7 +21,7 @@ As a claimant, I want entered information to be remembered, so that I do not los
 **Expense Claims / Listing**
 
 US02.01.01
-As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts.
+As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts. **(Populates, not proper view)** 
 
 US02.02.01
 As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.
@@ -40,7 +40,7 @@ As a claimant, I want to filter the list of expense claims by tags, to show only
 **Expense Items / Overall**
 
 US04.01.01
-As a claimant, I want to make one or more expense items for an expense claim, each of which has a date the expense was incurred, a category, a textual description, amount spent, and unit of currency.
+As a claimant, I want to make one or more expense items for an expense claim, each of which has a date the expense was incurred, a category, a textual description, amount spent, and unit of currency. **(Done)**  
 
 US04.02.01
 As a claimant, I want the category for an expense item to be one of air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies. **(Done)**  
@@ -61,7 +61,7 @@ US04.07.01
 As a claimant, I want to delete an expense item while changes are allowed.
 
 US04.08.01
-As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface.
+As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface. **(Done?)**  
 
 **Expense Items / Listing**
 
