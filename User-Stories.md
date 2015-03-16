@@ -52,7 +52,7 @@ US04.04.01
 As a claimant, I want to manually flag an expense item with an incompleteness indicator, even if all item fields have values, so that I am reminded that the item needs further editing. **(Done)**  
 
 US04.05.01
-As a claimant, I want to view an expense item and its details.
+As a claimant, I want to view an expense item and its details. **(Done)**  
 
 US04.06.01
 As a claimant, I want to edit an expense item while changes are allowed. **(Done, does not check allowable)**  
