@@ -66,12 +66,12 @@ As a claimant, I want the entry of an expense item to have minimal required navi
 **Expense Items / Listing**
 
 US05.01.01
-As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.
+As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator. **(Done, not proper values)**  
 
 **Expense Items / Receipts**
 
 US06.01.01
-As a claimant, I want to optionally take a single photograph of a receipt and attach the photograph to an editable expense item, so that there is supporting documentation for the expense item in case the physical receipt is lost.
+As a claimant, I want to optionally take a single photograph of a receipt and attach the photograph to an editable expense item, so that there is supporting documentation for the expense item in case the physical receipt is lost. *(Done, sends intent to photograph)** 
 
 US06.02.01
 As a claimant, I want to view any attached photographic receipt for an expense item.
