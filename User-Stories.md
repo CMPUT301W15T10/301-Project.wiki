@@ -55,7 +55,7 @@ US04.05.01
 As a claimant, I want to view an expense item and its details.
 
 US04.06.01
-As a claimant, I want to edit an expense item while changes are allowed.
+As a claimant, I want to edit an expense item while changes are allowed. **(Done, does not check allowable)**  
 
 US04.07.01
 As a claimant, I want to delete an expense item while changes are allowed.
