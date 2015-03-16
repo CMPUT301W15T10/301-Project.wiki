@@ -3,7 +3,7 @@
 ### misc
 
  * Comment on User is a bit confusing
- * I would probably say that session composes a user, but that's not a big deal
+ * I would probably say that session composes a user, but that's not a big deal **(No longer has a "session")** 
 
 ### good
 
@@ -16,8 +16,8 @@
 
 ### what is holding you back from excellence
 
- * some classes should have more methods (eg. how does session populate claims, save changes, etc..)
- * some classes could do with a bit more info. Is ReceiptManager for data access or is it a controller, or maybe both? "Manages" is very generic.
+ * some classes should have more methods (eg. how does session populate claims, save changes, etc..) **(Done)** 
+ * some classes could do with a bit more info. Is ReceiptManager for data access or is it a controller, or maybe both? "Manages" is very generic. **(Done)** 
 
  
 
@@ -27,7 +27,7 @@ Good job here, very happy with the steps taken to address feedback!
 
 ### misc
 
- * the UI Mockup/Storyboard page is broken
+ * the UI Mockup/Storyboard page is broken **(Done)** 
 
 ### good
 
