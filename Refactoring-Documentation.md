@@ -1,4 +1,4 @@
-**Commit:** 722c0b9    
+**Commit:** [722c0b9] (https://github.com/CMPUT301W15T10/301-Project/commit/722c0b9d000ff820e2a7211f88a90c5f1608bcf4)     
 **User:** Jordan  
 **Description:**  Used the refactor-->rename tool to change our ClaimSaves util into LocalClaimSaver. Did this because we will now be needing a RemoteClaimSaver as well. 
 
