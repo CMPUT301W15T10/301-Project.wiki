@@ -2,9 +2,35 @@
 **User:** Jordan  
 **Description:**  Used the refactor-->rename tool to change our ClaimSaves util into LocalClaimSaver. Did this because we will now be needing a RemoteClaimSaver as well. 
 
-**Commit:** 56059a9  
+**Commit:** [56059a9] (https://github.com/CMPUT301W15T10/301-Project/commit/56059a9d000ff820e2a7211f88a90c5f1608bcf4)  
 **User:** Edmond  
 **Description:**  
+<table>
+  <tr>
+    <th>From</th>
+    <th>To</th>
+  </tr>
+  <tr>
+    <td><code>Claim.Builder#copyFrom(Claim)</code></td>
+    <td><code>Claim#edit()</code></td>
+  </tr>
+  <tr>
+    <td><code>Expense.Builder#copyFrom(Expense)</code></td>
+    <td><code>Expense#edit()</code></td>
+  </tr>
+  <tr>
+    <td><code>Expense.Builder#amountInBigDecimal(BigDecimal)</code></td>
+    <td><code>Expense.Builder#amount(BigDecimal)</code></td>
+  </tr>
+  <tr>
+    <td><code>ClaimUtils.nonNullOrThrow(…)</code></td>
+    <td>now returns the object if it is not null, <br>e.g. 
+    <pre>
+UUID maybeNull = …; 
+UUID neverNull = ClaimUtils.nonNullOrThrow(maybeNull, "id");</pre>
+    </td>
+  </tr>
+</table>
 
 **Commit:** 7dc3a49  
 **User:** Morgan  
