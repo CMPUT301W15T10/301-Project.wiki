@@ -32,6 +32,6 @@ UUID neverNull = ClaimUtils.nonNullOrThrow(maybeNull, "id");</pre>
   </tr>
 </table>
 
-**Commit:** 7dc3a49  
+**Commit:** [7dc3a49] (https://github.com/CMPUT301W15T10/301-Project/commit/7dc3a4982f4211687d43e15002527287fbbd2eff)  
 **User:** Morgan  
 **Description:**  
