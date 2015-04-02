@@ -6,9 +6,9 @@ Going to do:
 Blockers: None     
 
 **Charles**  
-Have done:       
-Going to do:    
-Blockers:      
+Have done: Added some outstanding classes to UML diagram, went to weekly meeting (couldn't do much code wise due to blocker).      
+Going to do: Update and make Sequence Diagrams, clean up Class UML and keep adding to it.    
+Blockers: Google Play Services, can't install the right SDK stuff onto the lab computers...     
 
 **Blaine**  
 Have done:       
