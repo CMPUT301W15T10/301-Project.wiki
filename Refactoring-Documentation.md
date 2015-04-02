@@ -30,6 +30,10 @@ UUID maybeNull = …;
 UUID neverNull = ClaimUtils.nonNullOrThrow(maybeNull, "id");</pre>
     </td>
   </tr>
+  <tr>
+    <td>Destination String and reason String</td>
+    <td>Destination class, includes location, name, and reason</td>
+  </tr>
 </table>
 
 **Commit:** [7dc3a49] (https://github.com/CMPUT301W15T10/301-Project/commit/7dc3a4982f4211687d43e15002527287fbbd2eff)  
