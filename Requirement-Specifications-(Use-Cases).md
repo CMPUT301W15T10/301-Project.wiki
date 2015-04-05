@@ -1176,7 +1176,7 @@ Junit tests are located in the test package in the code section.
 # Use Cases Updated and Written for Project Part 5 (8 April 2015)
 
 
-# Geolocation Use Cases
+Geolocation Use Cases
 # Use Case 34 (US 10.01.01)
 
 <table>
