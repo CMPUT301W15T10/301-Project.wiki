@@ -1236,7 +1236,7 @@ Junit tests are located in the test package in the code section.
   </tr>
   <tr>
     <td>Goal:</td>
-    <td>The user is allowed to specify a geolocation manually by navigating a digital map view or with the assitance of GPS.</td>
+    <td>The user is allowed to specify a geolocation manually by navigating a digital map view or with the assistance of GPS.</td>
   </tr>
   <tr>
     <td>Trigger:</td>
@@ -1248,7 +1248,7 @@ Junit tests are located in the test package in the code section.
   </tr>
   <tr>
     <td>Postcondition:</td>
-    <td>The geolocation that the user specifies either by navigating the map view or referencing the current GPS position will be saved and will appear persistently as the geolocation that the user has set for their ome, claim destination, or expense location.</td>
+    <td>The geolocation that the user specifies either by navigating the map view or referencing the current GPS position will be saved and will appear persistently as the geolocation that the user has set for their home, claim destination, or expense location.</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
