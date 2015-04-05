@@ -1254,7 +1254,7 @@ Junit tests are located in the test package in the code section.
     <td>Basic Flow:</td>
     <td>
        1. User navigates to the claims list screen.<br>
-       2. Each claim displayed on the claims list screen returns a colour coded visual symbol that will distinguish whether it is distant or nearby travel to the user's home geolocation.<br>
+       2. Each claim displayed on the claims list screen returns a colour coded visual symbol that will distinguish whether it is distant or nearby travel in relation to the user's home geolocation.<br>
     </td>
   </tr>
   <tr>
@@ -1265,6 +1265,51 @@ Junit tests are located in the test package in the code section.
   </tr>
 </table>
 
+
+# Expense Items/Overall
+# Use Case 32 (US 04.09.01)
+
+<table>
+  <tr>
+    <td>Name:</td>
+    <td>Attach a Geolocation to an Editable Expense</td>
+  </tr>
+  <tr>
+    <td>Actors:</td>
+    <td>Claimant</td>
+  </tr>
+  <tr>
+    <td>Goal:</td>
+    <td>The user is allowed to specify and set a geolocation for an editable expense as a means to record where the expense was incurred.</td>
+  </tr>
+  <tr>
+    <td>Trigger:</td>
+    <td>User presses the Add Geolocation button on the edit expense screen.</td>
+  </tr>
+  <tr>
+    <td>Precondition:</td>
+    <td>User is creating or modifying an editable expense on the edit expense screen and wants to specify and set a geolocation for the expense.</td>
+  </tr>
+  <tr>
+    <td>Postcondition:</td>
+    <td>The geolocation that the user specifies and sets for the editable expense will be saved and will appear persistently on the edit expense screen.</td>
+  </tr>
+  <tr>
+    <td>Basic Flow:</td>
+    <td>
+       1. User presses the Add Geolocation button on the edit expense screen.<br>
+       2. User is taken to the associated edit geolocation screen.<br>
+       3. User is allowed to specify and set a geolocation either by navigating (clicking, dragging) to a particular location on a digital map view or by selecting the current position returned by the GPS.<br>
+    </td>
+  </tr>
+  <tr>
+    <td>Alternate flow:</td>
+    <td>
+        1.b User does not press the Add Geolocation button on the edit expense screen.<br>
+        4. User navigates to modify other fields on the edit expense screen.<br>
+    </td>
+  </tr>
+</table>
 
 # Geolocation
 # Use Case 34 (US 10.01.01)
@@ -1330,7 +1375,7 @@ Junit tests are located in the test package in the code section.
   </tr>
   <tr>
     <td>Trigger:</td>
-    <td>User presses the Choose a Location button on the edit geolocation screen.</td>
+    <td>User navigates to an edit geolocation screen associated with setting a home geolocation, claim destination geolocation, or expense geolocation.</td>
   </tr>
   <tr>
     <td>Precondition:</td>
