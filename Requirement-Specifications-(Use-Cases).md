@@ -1311,6 +1311,43 @@ Junit tests are located in the test package in the code section.
   </tr>
 </table>
 
+
+# Expense Item/Listing
+# Use Case 19 UPDATE (US 05.01.01, 08.04.01)
+
+<table>
+  <tr>
+    <td>Name:</td>
+    <td>List Expenses</td>
+  </tr>
+  <tr>
+    <td>Actors:</td>
+    <td>Claimant, Approver</td>
+  </tr>
+  <tr>
+    <td>Goal:</td>
+    <td>Display all expenses recorded by the user for a particular claim in order of entry</td>
+  </tr>
+  <tr>
+    <td>Trigger:</td>
+    <td>User presses the display expenses button</td>
+  </tr>
+  <tr>
+    <td>Precondition:</td>
+    <td>User is currently viewing a claim details screen</td>
+  </tr>
+  <tr>
+    <td>Postcondition:</td>
+    <td>User is directed to a list of all expenses recorded for the claim thus far, listed in order of entry. A description, category, date incurred, cost, unit of currency, availability of photographic receipt, availability of an attached geolocation, and completeness indicator is displayed for each listed expense. </td>
+  </tr>
+  <tr>
+    <td>Basic Flow:</td>
+    <td>
+1. User presses the display expenses button<br>
+2. User is directed to an expense list that will display a list of expenses with their properties summarised.</td>
+  </tr>
+</table>
+
 # Geolocation
 # Use Case 34 (US 10.01.01)
 
