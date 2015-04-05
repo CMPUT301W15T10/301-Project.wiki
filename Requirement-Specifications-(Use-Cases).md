@@ -1176,6 +1176,54 @@ Junit tests are located in the test package in the code section.
 # Use Cases Updated and Written for Project Part 5 (8 April 2015)
 
 
+# Expense Claims/Overall
+# Use Case 30 (US 01.07.01)
+
+<table>
+  <tr>
+    <td>Name:</td>
+    <td>View Set or Attached Geolocation with a Map</td>
+  </tr>
+  <tr>
+    <td>Actors:</td>
+    <td>Claimant</td>
+  </tr>
+  <tr>
+    <td>Goal:</td>
+    <td>The user is allowed to view any geolocation that has been set as a home geolocation, claim destination, or expense location using a map view.</td>
+  </tr>
+  <tr>
+    <td>Trigger:</td>
+    <td>User presses either the a) Edit Home Geolocation button on the claims list screen, b) Add Destination button on the edit claim screen, or c) Add Location button on the edit expense screen and enters the associated edit geolocation screen.</td>
+  </tr>
+  <tr>
+    <td>Precondition:</td>
+    <td>User has already set a geolocation for either the home geolocation, claim destination(s), or expense location.</td>
+  </tr>
+  <tr>
+    <td>Postcondition:</td>
+    <td>The geolocation that the user had previously set for either the home geolocation, claim destination(s), or expense location will appear flagged on a digital map view that appears on the associated edit geolocation screen.</td>
+  </tr>
+  <tr>
+    <td>Basic Flow:</td>
+    <td>
+       1. User presses the Edit Home Geolocation button on the claims list screen.<br>
+       1.II. User presses the Add Destination button on the edit claim screen.<br>
+       1.III. User presses the Add Location button on the edit expense screen.<br>
+       2. User is taken to the associated edit geolocation screen.<br>
+       3. The geolocation that the user has set previously will appear flagged on a digital map view that appears on the associated geolocation screen.
+    </td>
+  </tr>
+  <tr>
+    <td>Alternate flow:</td>
+    <td>
+        3.b User has not previously set any geolocation.<br>
+        4. No specific geolocation is flagged on the digital map view.<br>
+    </td>
+  </tr>
+</table>
+
+
 # Geolocation Use Cases
 # Use Case 34 (US 10.01.01)
 
@@ -1248,22 +1296,22 @@ Junit tests are located in the test package in the code section.
   </tr>
   <tr>
     <td>Postcondition:</td>
-    <td>The geolocation that the user specifies either by navigating the map view or referencing the current GPS position will be saved and will appear persistently as the geolocation that the user has set for their home, claim destination, or expense location.</td>
+    <td>The geolocation that the user specifies either by navigating the map view or selecting the current GPS position will be saved and will appear persistently as the geolocation that the user has set for their home, claim destination geolocation, or expense geolocation.</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
     <td>
        1. User presses the Edit Home Geolocation button on the claims list screen.<br>
-       1.II. User presses the Add Destination button on the edit claim screen.<br>
-       1.III. User presses the Add Location button on the edit expense screen.<br>
+       1.II. User presses the Add Destination Geolocation button on the edit claim screen.<br>
+       1.III. User presses the Add Geolocation button on the edit expense screen.<br>
        2. User is taken to the associated edit geolocation screen.<br>
-       3. User is allowed to specify and set a geolocation either by navigating (clicking, dragging) to a particular location on a digital map view or by referencing the current position returned by the GPS.
+       3. User is allowed to specify and set a geolocation either by navigating (clicking, dragging) to a particular location on a digital map view or by selecting the current position returned by the GPS.
     </td>
   </tr>
   <tr>
     <td>Alternate flow:</td>
     <td>
-        1.b User does not press on any of the various edit geolocation/destination buttons.<br>
+        1.b User does not press on any of the various edit/add geolocation buttons.<br>
         4. User navigates to use the application's other functionality.<br>
     </td>
   </tr>
@@ -1282,19 +1330,19 @@ Junit tests are located in the test package in the code section.
   </tr>
   <tr>
     <td>Goal:</td>
-    <td>The user is allowed to view any geolocation that has been set as a home geolocation, claim destination, or expense location using a map view.</td>
+    <td>The user is allowed to view any geolocation that has been set as a home geolocation, claim destination geolocation, or expense geolocation using a map view.</td>
   </tr>
   <tr>
     <td>Trigger:</td>
-    <td>User presses either the a) Edit Home Geolocation button on the claims list screen, b) Add Destination button on the edit claim screen, or c) Add Location button on the edit expense screen and enters the associated edit geolocation screen.</td>
+    <td>User presses either the a) Edit Home Geolocation button on the claims list screen, b) Add Destination Geolocation button on the edit claim screen, or c) Add Geolocation button on the edit expense screen and enters the associated edit geolocation screen.</td>
   </tr>
   <tr>
     <td>Precondition:</td>
-    <td>User has already set a geolocation for either the home geolocation, claim destination(s), or expense location.</td>
+    <td>User has already set a geolocation for either the home geolocation, claim destination geolocation, or expense geolocation.</td>
   </tr>
   <tr>
     <td>Postcondition:</td>
-    <td>The geolocation that the user had previously set for either the home geolocation, claim destination(s), or expense location will appear flagged on a digital map view that appears on the associated edit geolocation screen.</td>
+    <td>The geolocation that the user had previously set for either the home geolocation, claim destination geolocation, or expense geolocation will appear flagged on a digital map view that appears on the associated edit geolocation screen.</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
@@ -1313,4 +1361,4 @@ Junit tests are located in the test package in the code section.
         4. No specific geolocation is flagged on the digital map view.<br>
     </td>
   </tr>
-</table>  
+</table>
