@@ -1240,7 +1240,7 @@ Junit tests are located in the test package in the code section.
   </tr>
   <tr>
     <td>Trigger:</td>
-    <td>User presses the Select a Location button on the edit geolocation screen.</td>
+    <td>User presses the Choose a Location button on the edit geolocation screen.</td>
   </tr>
   <tr>
     <td>Precondition:</td>
