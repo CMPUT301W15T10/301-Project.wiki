@@ -1348,6 +1348,54 @@ Junit tests are located in the test package in the code section.
   </tr>
 </table>
 
+
+# Expense Claims/Approval
+# Use Case 33 (US 08.09.01)
+
+<table>
+  <tr>
+    <td>Name:</td>
+    <td>Approver Cannot Return or Approve Expense Claims For Which the Approver Was the Claimant. </td>
+  </tr>
+  <tr>
+    <td>Actors:</td>
+    <td>Approver</td>
+  </tr>
+  <tr>
+    <td>Goal:</td>
+    <td>The approver is not allowed to return or approve expense claims for which the approver was the claimant.</td>
+  </tr>
+  <tr>
+    <td>Trigger:</td>
+    <td>When signed into the application as an approver, the user attempts to return or approve expense claims for which they were the claimant.</td>
+  </tr>
+  <tr>
+    <td>Precondition:</td>
+    <td>As a claimant, the user has created and submitted an expense claim(s) for an approver to approve. The same user later logs onto the application as an approver and attempts to return or approve those claims for which they were the claimant.</td>
+  </tr>
+  <tr>
+    <td>Postcondition:</td>
+    <td>A message cautions the approver user about trying to return or approve claims for which the approver user was the original claimant and notes that such actions are impossible.</td>
+  </tr>
+  <tr>
+    <td>Basic Flow:</td>
+    <td>
+       1. User signs into the application as an approver.<br>
+       2. User selects to review an expense claim that for which they were the claimant.<br>
+       3. User attempts to press the return or approve buttons for the expense claim.<br>
+       4. A message cautions the approver user about trying to return or approve claims for which the approver user was the original claimant and notes that such actions are impossible.<br>
+    </td>
+  </tr>
+  <tr>
+    <td>Alternate flow:</td>
+    <td>
+        3.b User does not attempt to return or approve claims for which they were the claimant.<br>
+        5. The approver user is allowed to navigate to, review, and return or approve expense claims for which they were not the claimant.<br>
+    </td>
+  </tr>
+</table>
+
+
 # Geolocation
 # Use Case 34 (US 10.01.01)
 
