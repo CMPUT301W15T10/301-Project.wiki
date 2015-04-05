@@ -1228,7 +1228,7 @@ Junit tests are located in the test package in the code section.
 <table>
   <tr>
     <td>Name:</td>
-    <td>Colour Code Claims based on Distant or Nearby Travel</td>
+    <td>Colour Code Claims Based on Distant or Nearby Travel</td>
   </tr>
   <tr>
     <td>Actors:</td>
