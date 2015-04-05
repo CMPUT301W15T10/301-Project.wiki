@@ -1222,7 +1222,51 @@ Junit tests are located in the test package in the code section.
 </table>
 
 
-# Geolocation Use Cases
+# Expense Claims/Listing
+# Use Case 31 (US 02.03.01)
+
+<table>
+  <tr>
+    <td>Name:</td>
+    <td>Colour Code Claims based on Distant or Nearby Travel</td>
+  </tr>
+  <tr>
+    <td>Actors:</td>
+    <td>Claimant</td>
+  </tr>
+  <tr>
+    <td>Goal:</td>
+    <td>Claims displayed on the claims list screen will be colour coded based on the distance from a claim's first destination geolocation to the user's home geolocation. This will allow users to distinguish between claims for distant or nearby travel.</td>
+  </tr>
+  <tr>
+    <td>Trigger:</td>
+    <td>User navigates to and views the claims list screen.</td>
+  </tr>
+  <tr>
+    <td>Precondition:</td>
+    <td>User has created a claim(s) and has created one or more destinations in the claim(s). The user has also specified and set a geolocation for at least the very first destination in the claim's list of destinations.</td>
+  </tr>
+  <tr>
+    <td>Postcondition:</td>
+    <td>The claims displayed on the claims list screen will each have an associated colour coded visual symbol that denotes how far away the geolocation for the first destination in a claim is from the user's home geolocation.</td>
+  </tr>
+  <tr>
+    <td>Basic Flow:</td>
+    <td>
+       1. User navigates to the claims list screen.<br>
+       2. Each claim displayed on the claims list screen returns a colour coded visual symbol that will distinguish whether it is distant or nearby travel to the user's home geolocation.<br>
+    </td>
+  </tr>
+  <tr>
+    <td>Alternate flow:</td>
+    <td>
+        2.b If the user has not created any destinations in their claims or has not set any geolocations for the claim destinations, then these claims on the claims list screen will not be distinguised for distant or nearby travel.<br>
+    </td>
+  </tr>
+</table>
+
+
+# Geolocation
 # Use Case 34 (US 10.01.01)
 
 <table>
