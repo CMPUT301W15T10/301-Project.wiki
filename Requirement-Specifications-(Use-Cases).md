@@ -1182,7 +1182,7 @@ Junit tests are located in the test package in the code section.
 <table>
   <tr>
     <td>Name:</td>
-    <td>View Set or Attached Geolocation with a Map</td>
+    <td>Attach a Geolocation to a Claim Destination</td>
   </tr>
   <tr>
     <td>Actors:</td>
@@ -1190,35 +1190,33 @@ Junit tests are located in the test package in the code section.
   </tr>
   <tr>
     <td>Goal:</td>
-    <td>The user is allowed to view any geolocation that has been set as a home geolocation, claim destination, or expense location using a map view.</td>
+    <td>When the user is adding a destination to a claim, the user is allowed to specify and set a geolocation for the destination.</td>
   </tr>
   <tr>
     <td>Trigger:</td>
-    <td>User presses either the a) Edit Home Geolocation button on the claims list screen, b) Add Destination button on the edit claim screen, or c) Add Location button on the edit expense screen and enters the associated edit geolocation screen.</td>
+    <td>User presses the 'Tap to select a geolocation' button on the edit destination screen.</td>
   </tr>
   <tr>
     <td>Precondition:</td>
-    <td>User has already set a geolocation for either the home geolocation, claim destination(s), or expense location.</td>
+    <td>User has created a claim and presses the 'Tap to choose a destination' button on the edit claim screen.</td>
   </tr>
   <tr>
     <td>Postcondition:</td>
-    <td>The geolocation that the user had previously set for either the home geolocation, claim destination(s), or expense location will appear flagged on a digital map view that appears on the associated edit geolocation screen.</td>
+    <td>The geolocation that the user specifies and sets for the claim destination will be saved and will appear persistently on the edit destination screen.</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
     <td>
-       1. User presses the Edit Home Geolocation button on the claims list screen.<br>
-       1.II. User presses the Add Destination button on the edit claim screen.<br>
-       1.III. User presses the Add Location button on the edit expense screen.<br>
-       2. User is taken to the associated edit geolocation screen.<br>
-       3. The geolocation that the user has set previously will appear flagged on a digital map view that appears on the associated geolocation screen.
+       1. User presses the 'Tap to choose a destination' button on the edit claim screen.<br>
+       2. User presses the 'Tap to select a geolocation' button on the edit destination screen.<br>
+       3. User specifies and sets a geolocation either by navigating a digital map view or selecting the current GPS position returned.<br>
     </td>
   </tr>
   <tr>
     <td>Alternate flow:</td>
     <td>
-        3.b User has not previously set any geolocation.<br>
-        4. No specific geolocation is flagged on the digital map view.<br>
+        2.b User does not press the 'Tap the select a geolocation button' on the edit destination screen.<br>
+        4. User navigates to modify other fields on the edit destination screen.<br>
     </td>
   </tr>
 </table>
