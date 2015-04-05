@@ -1176,7 +1176,7 @@ Junit tests are located in the test package in the code section.
 # Use Cases Updated and Written for Project Part 5 (8 April 2015)
 
 
-Geolocation Use Cases
+# Geolocation Use Cases
 # Use Case 34 (US 10.01.01)
 
 <table>
@@ -1210,7 +1210,7 @@ Geolocation Use Cases
        1. User logs onto the application.<br>
        2. User is taken to the claims list screen.<br>
        3. User presses the Edit Home Geolocation button.<br>
-       4. User is taken to the edit home geolocation screen.<br>
+       4. User is taken to the edit geolocation screen.<br>
        5. User is allowed to select from various locations to set as their home geolocation.
     </td>
   </tr>
@@ -1219,6 +1219,52 @@ Geolocation Use Cases
     <td>
         3.b User does not press on the Edit Home Geolocation button.<br>
         3.c User navigates to use the application's other functionality.<br>
+    </td>
+  </tr>
+</table> 
+
+# Use Case 35 (US 10.02.01)
+
+<table>
+  <tr>
+    <td>Name:</td>
+    <td>Specify Geolocation with GPS or Map</td>
+  </tr>
+  <tr>
+    <td>Actors:</td>
+    <td>Claimant</td>
+  </tr>
+  <tr>
+    <td>Goal:</td>
+    <td>The user is allowed to specify a geolocation manually by navigating a digital map view or with the assitance of GPS.</td>
+  </tr>
+  <tr>
+    <td>Trigger:</td>
+    <td>User presses the Select a Location button on the edit geolocation screen.</td>
+  </tr>
+  <tr>
+    <td>Precondition:</td>
+    <td>User has successfully logged into the application and is either wanting to a) edit their home geolocation from the claims list screen, b) edit the geolocation of a destination from the edit claim screen, or c)edit the geolocation of an expense from the edit expense screen.</td>
+  </tr>
+  <tr>
+    <td>Postcondition:</td>
+    <td>The geolocation that the user specifies either by navigating the map view or referencing the current GPS position will be saved and will appear persistently as the geolocation that the user has set for their ome, claim destination, or expense location.</td>
+  </tr>
+  <tr>
+    <td>Basic Flow:</td>
+    <td>
+       1. User presses the Edit Home Geolocation button on the claims list screen.<br>
+       1.II. User presses the Add Destination button on the edit claim screen.<br>
+       1.III. User presses the Add Location button on the edit expense screen.<br>
+       2. User is taken to the edit geolocation screen.<br>
+       3. User is allowed to specify and set a geolocation either by navigating (clicking, dragging) to a particular location on a digital map view or by referencing the current position returned by the GPS.
+    </td>
+  </tr>
+  <tr>
+    <td>Alternate flow:</td>
+    <td>
+        1.b User does not press on any of the various edit geolocation/destination buttons.<br>
+        4. User navigates to use the application's other functionality.<br>
     </td>
   </tr>
 </table> 
