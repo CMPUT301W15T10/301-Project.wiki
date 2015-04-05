@@ -1173,4 +1173,51 @@ When the user reconnects the data is pushed to the server and the user is toaste
 Junit tests are located in the test package in the code section.
 
 
-# Use Cases Updated and Written for Project Part 5 (8 April 2015) 
+# Use Cases Updated and Written for Project Part 5 (8 April 2015)
+
+
+# Use Case 34 (US 10.01.01)
+
+<table>
+  <tr>
+    <td>Name:</td>
+    <td>Set Home Geolocation</td>
+  </tr>
+  <tr>
+    <td>Actors:</td>
+    <td>Claimant</td>
+  </tr>
+  <tr>
+    <td>Goal:</td>
+    <td>The user is allowed to specify and set their home geolocation (where they consider their personal place of residence).</td>
+  </tr>
+  <tr>
+    <td>Trigger:</td>
+    <td>User presses the Edit Home Geolocation button on the claims list screen.</td>
+  </tr>
+  <tr>
+    <td>Precondition:</td>
+    <td>User has successfully logged into the application and is on the claims list screen.</td>
+  </tr>
+  <tr>
+    <td>Postcondition:</td>
+    <td>The home geolocation that the user has set will be saved and will appear persistently when the user presses the Edit Home Geolocation button and enters the edit home geolocation screen.</td>
+  </tr>
+  <tr>
+    <td>Basic Flow:</td>
+    <td>
+       1. User logs onto the application.<br>
+       2. User is taken to the claims list screen.<br>
+       3. User presses the Edit Home Geolocation button.<br>
+       4. User is taken to the edit home geolocation screen.<br>
+       5. User is allowed to select from various locations to set as their home geolocation.
+    </td>
+  </tr>
+  <tr>
+    <td>Alternate flow:</td>
+    <td>
+        3.b User does not press on the Edit Home Geolocation button.<br>
+        3.c User navigates to use the application's other functionality.<br>
+    </td>
+  </tr>
+</table> 
