@@ -1173,7 +1173,7 @@ When the user reconnects the data is pushed to the server and the user is toaste
 Junit tests are located in the test package in the code section.
 
 
-# Use Cases Updated and Written for Project Part 5 (8 April 2015)
+# Use Cases Updated and Written for Project Part 5 (7 April 2015)
 
 
 # Expense Claims/Overall
