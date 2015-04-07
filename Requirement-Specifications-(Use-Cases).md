@@ -220,24 +220,24 @@
 </table>
 
 
-# Use Case 6 (US 02.01.01, US 02.02.01)
+# Use Case 6 UPDATE (US 02.01.01, US 02.02.01, US 08.09.01)
 
 <table>
   <tr>
     <td>Name:</td>
-    <td>List Claims</td>
+    <td>List Claims as either a Claimant or Approver</td>
   </tr>
   <tr>
     <td>Actors:</td>
-    <td>Claimant</td>
+    <td>Claimant, Approver</td>
   </tr>
   <tr>
     <td>Goal:</td>
-    <td>View all available claims</td>
+    <td>View claims associated to a role</td>
   </tr>
   <tr>
     <td>Trigger:</td>
-    <td>Claimant opens app or returns from viewing a claim</td>
+    <td>User enters to app </td>
   </tr>
   <tr>
     <td>Precondition:</td>
@@ -250,7 +250,8 @@
   <tr>
     <td>Basic Flow:</td>
     <td>
-1. App opens and displays all of the claims created by the claimant<br>
+1. App opens and displays a claims list with tab selection for role<br>
+2. User clicks on what role they wish to be in (or remain as a claimant)
 2. The claims are sorted by decreasing start date.<br>
 3. All of the information related to the claim is displayed<br>
 4. User scrolls</td>
@@ -728,7 +729,7 @@ When the user reconnects the data is pushed to the server and the user is toaste
 </table>
 
 
-# Use Case 19 (US 05.01.01, 08.04.01)
+# Use Case 19 UPDATE (US 05.01.01, 08.04.01)
 
 <table>
   <tr>
@@ -753,15 +754,16 @@ When the user reconnects the data is pushed to the server and the user is toaste
   </tr>
   <tr>
     <td>Postcondition:</td>
-    <td>User is directed to a list of all expenses recorded for the claim thus far, listed in order of entry. A description, category, date incurred, cost, unit of currency, availability of photographic receipt, and completeness indicator is displayed for each listed expense. </td>
+    <td>User is directed to a list of all expenses recorded for the claim thus far, listed in order of entry. A description, category, date incurred, cost, unit of currency, availability of photographic receipt, availability of an attached geolocation, and completeness indicator is displayed for each listed expense. </td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
     <td>
 1. User presses the display expenses button<br>
-2. User is directed to an expense list</td>
+2. User is directed to an expense list that will display a list of expenses with their properties summarised. expenses incurred nearby are color coded.</td>
   </tr>
 </table>
+
 
 
 # Use Case 20 (US 07.01.01, US 07.02.01)
@@ -1207,10 +1209,9 @@ Junit tests are located in the test package in the code section.
   <tr>
     <td>Basic Flow:</td>
     <td>
-       1. User presses the 'Tap to select a location' button on the edit destination screen.<br>
-       2. System presents a map centered on their location and a textbox<br>
-       3. User either presses a point on the map or types a place into the textbox<br>
-       4. User presses done<br>
+       1. System presents a map centered on their location and a textbox<br>
+       2. User either presses a point on the map or types a place into the textbox<br>
+       3. User presses done<br>
     </td>
   </tr>
 </table>
@@ -1222,7 +1223,7 @@ Junit tests are located in the test package in the code section.
 <table>
   <tr>
     <td>Name:</td>
-    <td>Colour Code Claims Based on Distant or Nearby Travel</td>
+    <td>Color Code Claims Based on Distant or Nearby Travel</td>
   </tr>
   <tr>
     <td>Actors:</td>
@@ -1230,7 +1231,7 @@ Junit tests are located in the test package in the code section.
   </tr>
   <tr>
     <td>Goal:</td>
-    <td>Claims displayed on the claims list screen will be colour coded based on the distance from a claim's first destination geolocation to the user's home geolocation. This will allow users to distinguish between claims for distant or nearby travel.</td>
+    <td>Claims displayed on the claims list screen will be color coded based on the distance from a claim's first destination geolocation to the user's home geolocation. This will allow users to distinguish between claims for distant or nearby travel.</td>
   </tr>
   <tr>
     <td>Trigger:</td>
@@ -1242,19 +1243,18 @@ Junit tests are located in the test package in the code section.
   </tr>
   <tr>
     <td>Postcondition:</td>
-    <td>The claims displayed on the claims list screen will each have an associated colour coded visual symbol that denotes how far away the geolocation for the first destination in a claim is from the user's home geolocation.</td>
+    <td>The claims displayed on the claims list screen will each have an associated color coded visual symbol that denotes how far away the geolocation for the first destination in a claim is from the user's home geolocation.</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
     <td>
-       1. User navigates to the claims list screen.<br>
-       2. Each claim displayed on the claims list screen returns a colour coded visual symbol that will distinguish whether it is distant or nearby travel in relation to the user's home geolocation.<br>
+       1. Each claim displayed on the claims list screen returns a color coded visual symbol that will distinguish whether it is distant or nearby travel in relation to the user's home geolocation.<br>
     </td>
   </tr>
   <tr>
     <td>Alternate flow:</td>
     <td>
-        2.b If the user has not created any destinations in their claims or has not set any geolocations for the claim destinations, then these claims on the claims list screen will not be distinguised for distant or nearby travel.<br>
+        1.b If the user has not created any destinations in their claims or has not set any geolocations for the claim destinations, then these claims on the claims list screen will not be distinguised for distant or nearby travel.<br>
     </td>
   </tr>
 </table>
@@ -1291,107 +1291,17 @@ Junit tests are located in the test package in the code section.
   <tr>
     <td>Basic Flow:</td>
     <td>
-       1. User presses the Add Geolocation button on the edit expense screen.<br>
-       2. User is taken to the associated edit geolocation screen.<br>
-       3. User is allowed to specify and set a geolocation either by navigating (clicking, dragging) to a particular location on a digital map view or by selecting the current position returned by the GPS.<br>
-    </td>
-  </tr>
-  <tr>
-    <td>Alternate flow:</td>
-    <td>
-        1.b User does not press the Add Geolocation button on the edit expense screen.<br>
-        4. User navigates to modify other fields on the edit expense screen.<br>
+       1. User is taken to the associated edit geolocation screen.<br>
+       2. User is allowed to specify and set a geolocation either by navigating (clicking, dragging) to a particular location on a digital map view or by selecting the current position returned by the GPS.<br>
     </td>
   </tr>
 </table>
 
 
-# Expense Item/Listing
-# Use Case 19 UPDATE (US 05.01.01, 08.04.01)
-
-<table>
-  <tr>
-    <td>Name:</td>
-    <td>List Expenses</td>
-  </tr>
-  <tr>
-    <td>Actors:</td>
-    <td>Claimant, Approver</td>
-  </tr>
-  <tr>
-    <td>Goal:</td>
-    <td>Display all expenses recorded by the user for a particular claim in order of entry</td>
-  </tr>
-  <tr>
-    <td>Trigger:</td>
-    <td>User presses the display expenses button</td>
-  </tr>
-  <tr>
-    <td>Precondition:</td>
-    <td>User is currently viewing a claim details screen</td>
-  </tr>
-  <tr>
-    <td>Postcondition:</td>
-    <td>User is directed to a list of all expenses recorded for the claim thus far, listed in order of entry. A description, category, date incurred, cost, unit of currency, availability of photographic receipt, availability of an attached geolocation, and completeness indicator is displayed for each listed expense. </td>
-  </tr>
-  <tr>
-    <td>Basic Flow:</td>
-    <td>
-1. User presses the display expenses button<br>
-2. User is directed to an expense list that will display a list of expenses with their properties summarised. expenses incurred nearby are color coded.</td>
-  </tr>
-</table>
-
-
-# Expense Claims/Approval
-# Use Case 33 (US 08.09.01)
-
-<table>
-  <tr>
-    <td>Name:</td>
-    <td>Approver Cannot Return or Approve Expense Claims For Which the Approver Was the Claimant. </td>
-  </tr>
-  <tr>
-    <td>Actors:</td>
-    <td>Approver</td>
-  </tr>
-  <tr>
-    <td>Goal:</td>
-    <td>The approver is not allowed to return or approve expense claims for which the approver was the claimant.</td>
-  </tr>
-  <tr>
-    <td>Trigger:</td>
-    <td>When signed into the application as an approver, the user attempts to return or approve expense claims for which they were the claimant.</td>
-  </tr>
-  <tr>
-    <td>Precondition:</td>
-    <td>As a claimant, the user has created and submitted an expense claim(s) for an approver to approve. The same user later logs onto the application as an approver and attempts to return or approve those claims for which they were the claimant.</td>
-  </tr>
-  <tr>
-    <td>Postcondition:</td>
-    <td>A message cautions the approver user about trying to return or approve claims for which the approver user was the original claimant and notes that such actions are impossible.</td>
-  </tr>
-  <tr>
-    <td>Basic Flow:</td>
-    <td>
-       1. User signs into the application as an approver.<br>
-       2. User selects to review an expense claim that for which they were the claimant.<br>
-       3. User attempts to press the return or approve buttons for the expense claim.<br>
-       4. A message cautions the approver user about trying to return or approve claims for which the approver user was the original claimant and notes that such actions are impossible.<br>
-    </td>
-  </tr>
-  <tr>
-    <td>Alternate flow:</td>
-    <td>
-        3.b User does not attempt to return or approve claims for which they were the claimant.<br>
-        5. The approver user is allowed to navigate to, review, and return or approve expense claims for which they were not the claimant.<br>
-    </td>
-  </tr>
-</table>
 
 
 # Geolocation
-# Use Case 34 (US 10.01.01)
+# Use Case 33 (US 10.01.01)
 
 <table>
   <tr>
@@ -1408,7 +1318,7 @@ Junit tests are located in the test package in the code section.
   </tr>
   <tr>
     <td>Trigger:</td>
-    <td>User presses the Edit Home Geolocation button on the claims list screen.</td>
+    <td>User presses the Home button in the settings menu on the claims list screen.</td>
   </tr>
   <tr>
     <td>Precondition:</td>
@@ -1416,28 +1326,21 @@ Junit tests are located in the test package in the code section.
   </tr>
   <tr>
     <td>Postcondition:</td>
-    <td>The home geolocation that the user has set will be saved and will appear persistently when the user presses the Edit Home Geolocation button and enters the edit home geolocation screen.</td>
+    <td>The home geolocation that the user has set will be saved and will appear persistently when the user presses the Home button in the settings menu and enters the edit home geolocation screen.</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
     <td>
        1. User logs onto the application.<br>
        2. User is taken to the claims list screen.<br>
-       3. User presses the Edit Home Geolocation button.<br>
+       3. User presses the Home button in the settings menu.<br>
        4. User is taken to the edit geolocation screen.<br>
        5. User is allowed to select from various locations to set as their home geolocation.
     </td>
   </tr>
-  <tr>
-    <td>Alternate flow:</td>
-    <td>
-        3.b User does not press on the Edit Home Geolocation button.<br>
-        3.c User navigates to use the application's other functionality.<br>
-    </td>
-  </tr>
 </table> 
 
-# Use Case 35 (US 10.02.01)
+# Use Case 34 (US 10.02.01)
 
 <table>
   <tr>
@@ -1467,23 +1370,14 @@ Junit tests are located in the test package in the code section.
   <tr>
     <td>Basic Flow:</td>
     <td>
-       1. User presses the Edit Home Geolocation button on the claims list screen.<br>
-       1.II. User presses the Add Destination Geolocation button on the edit claim screen.<br>
-       1.III. User presses the Add Geolocation button on the edit expense screen.<br>
+       1. User indicates that they want to add a Geolocation either as Home, to an Expense or Destination.
        2. User is taken to the associated edit geolocation screen.<br>
        3. User is allowed to specify and set a geolocation either by navigating (clicking, dragging) to a particular location on a digital map view or by selecting the current position returned by the GPS.
     </td>
   </tr>
-  <tr>
-    <td>Alternate flow:</td>
-    <td>
-        1.b User does not press on any of the various edit/add geolocation buttons.<br>
-        4. User navigates to use the application's other functionality.<br>
-    </td>
-  </tr>
 </table>
 
-# Use Case 36 (US 10.03.01)
+# Use Case 35 (US 10.03.01)
 
 <table>
   <tr>
@@ -1513,18 +1407,17 @@ Junit tests are located in the test package in the code section.
   <tr>
     <td>Basic Flow:</td>
     <td>
-       1. User presses the Edit Home Geolocation button on the claims list screen.<br>
-       1.II. User presses the Add Destination button on the edit claim screen.<br>
-       1.III. User presses the Add Location button on the edit expense screen.<br>
-       2. User is taken to the associated edit geolocation screen.<br>
-       3. The geolocation that the user has set previously will appear flagged on a digital map view that appears on the associated geolocation screen.
+       1. User is taken to the associated edit geolocation screen.<br>
+       2. The geolocation that the user has set previously will appear flagged on a digital map view that appears on the associated geolocation screen.
     </td>
   </tr>
   <tr>
     <td>Alternate flow:</td>
     <td>
-        3.b User has not previously set any geolocation.<br>
-        4. No specific geolocation is flagged on the digital map view.<br>
+        1.b User has not previously set any geolocation.<br>
+        3. No specific geolocation is flagged on the digital map view.<br>
     </td>
   </tr>
 </table>
+
+**Use Case 9 and 16 have been updated for Project Part 5**
