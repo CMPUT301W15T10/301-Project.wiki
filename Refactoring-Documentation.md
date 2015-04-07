@@ -38,4 +38,13 @@ UUID neverNull = ClaimUtils.nonNullOrThrow(maybeNull, "id");</pre>
 
 **Commit:** [7dc3a49] (https://github.com/CMPUT301W15T10/301-Project/commit/7dc3a4982f4211687d43e15002527287fbbd2eff)  
 **User:** Morgan  
-**Description:**  
+**Description:** Changed how the Uri for a receipt was determined. Will now be able to use it for multiple activities.
+
+**Commit:** [926cc4b] (https://github.com/CMPUT301W15T10/301-Project/commit/926cc4b79be06b52eb1552f85dd3b9c1cb75c402)  
+**User:** Morgan  
+**Description:** Changed how we transfer data around from using parcelable to just passing the ids and getting them from a central list. This makes the transfers faster, and made it cleaner because there are now far fewer copies of Claim/Expenses being passed around.  
+
+**Commit:** [f78b81f] (https://github.com/CMPUT301W15T10/301-Project/commit/f78b81fa4c8e9fdfe119f211e7eb8b51051c3c50)  
+**User:** Morgan  
+**Description:** Changed how we store receipts to use Base64 string. This makes it so they are automatically uploaded to elasticsearch.
+
