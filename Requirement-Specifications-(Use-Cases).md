@@ -1190,33 +1190,27 @@ Junit tests are located in the test package in the code section.
   </tr>
   <tr>
     <td>Goal:</td>
-    <td>When the user is adding a destination to a claim, the user is allowed to specify and set a geolocation for the destination.</td>
+    <td>Attach a geolocation to a claim destination.</td>
   </tr>
   <tr>
     <td>Trigger:</td>
-    <td>User presses the 'Tap to select a geolocation' button on the edit destination screen.</td>
+    <td>User presses the 'Tap to select a location' button.</td>
   </tr>
   <tr>
     <td>Precondition:</td>
-    <td>User has created a claim and presses the 'Tap to choose a destination' button on the edit claim screen.</td>
+    <td>User is editing or creating a claim</td>
   </tr>
   <tr>
     <td>Postcondition:</td>
-    <td>The geolocation that the user specifies and sets for the claim destination will be saved and will appear persistently on the edit destination screen.</td>
+    <td>A geolocation will be attached to the editing or new claim.</td>
   </tr>
   <tr>
     <td>Basic Flow:</td>
     <td>
-       1. User presses the 'Tap to choose a destination' button on the edit claim screen.<br>
-       2. User presses the 'Tap to select a geolocation' button on the edit destination screen.<br>
-       3. User specifies and sets a geolocation either by navigating a digital map view or selecting the current GPS position returned.<br>
-    </td>
-  </tr>
-  <tr>
-    <td>Alternate flow:</td>
-    <td>
-        2.b User does not press the 'Tap the select a geolocation button' on the edit destination screen.<br>
-        4. User navigates to modify other fields on the edit destination screen.<br>
+       1. User presses the 'Tap to select a location' button on the edit destination screen.<br>
+       2. System presents a map centered on their location and a textbox<br>
+       3. User either presses a point on the map or types a place into the textbox<br>
+       4. User presses done<br>
     </td>
   </tr>
 </table>
@@ -1224,8 +1218,6 @@ Junit tests are located in the test package in the code section.
 
 # Expense Claims/Listing
 # Use Case 31 (US 02.03.01)
-
-<table>
   <tr>
     <td>Name:</td>
     <td>Colour Code Claims Based on Distant or Nearby Travel</td>
@@ -1344,7 +1336,7 @@ Junit tests are located in the test package in the code section.
     <td>Basic Flow:</td>
     <td>
 1. User presses the display expenses button<br>
-2. User is directed to an expense list that will display a list of expenses with their properties summarised.</td>
+2. User is directed to an expense list that will display a list of expenses with their properties summarised. expenses incurred nearby are color coded.</td>
   </tr>
 </table>
 
