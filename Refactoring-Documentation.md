@@ -53,3 +53,9 @@ UUID neverNull = ClaimUtils.nonNullOrThrow(maybeNull, "id");</pre>
 **User:** Blaine
 
 **Description:** Moved LocalClaimSaves and RemoteSaver to serialization to make their intentions more obvious. Accidentally split into two commits as I forgot to add
+
+**Commit:** [20b17f3] (https://github.com/CMPUT301W15T10/301-Project/commit/20b17f3560722829b554d675c46478f504136975)
+
+**User:** Blaine
+
+**Description:** Moved nonNullOrThrow to a normal Utils class instead of ClaimUtils. Also deleted ClaimUtils
