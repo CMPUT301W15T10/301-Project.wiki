@@ -49,5 +49,7 @@ UUID neverNull = ClaimUtils.nonNullOrThrow(maybeNull, "id");</pre>
 **Description:** Changed how we store receipts to use Base64 string. This makes it so they are automatically uploaded to elasticsearch.
 
 **Commit:** [60cf9b8] (https://github.com/CMPUT301W15T10/301-Project/commit/60cf9b84bb06d5bb24c840d6223058d5298ea621) and [p8793ac2] (https://github.com/CMPUT301W15T10/301-Project/commit/8793ac21a5c2c7f5aa57b62c45c74d1503c11ffb)
+
 **User:** Blaine
+
 **Description:** Moved LocalClaimSaves and RemoteSaver to serialization to make their intentions more obvious. Accidentally split into two commits as I forgot to add
