@@ -648,7 +648,7 @@ When the user reconnects the data is pushed to the server and the user is toaste
 </table>
 
 
-# Use Case 17 (US 4.06.01)
+# Use Case 17 (US 4.04.01, 4.06.01)
 
 <table>
   <tr>
@@ -680,12 +680,14 @@ When the user reconnects the data is pushed to the server and the user is toaste
     <td>1. The system prompts the user with all of the data entries for an expense, including the date the expense was incurred, a category, a textual description, amount spent, unit of currency, and the option to flag the expense as being incomplete.<br>
 2. The system fills out all inputs that have already been entered<br>
 3. The user inputs the data that they have available.<br>
-4. The system rejects all invalid inputs. Currency is one of CAD, USD, EUR, GBP, CHF, JPY, or CNY. Category is one of airfare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.<br>
-5. The user hits save</td>
+4. User can manually flag the expense item as incomplete. <br>
+5. The system rejects all invalid inputs. Currency is one of CAD, USD, EUR, GBP, CHF, JPY, or CNY. Category is one of airfare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.<br>
+6. The user hits save</td>
   </tr>
   <tr>
     <td>Exception flow:</td>
     <td>3a. The user presses discard, causing all changes to be discarded</td>
+    <td>4a. The user does not indicate the expense as complete, noted in the expense list. <br>
   </tr>
 </table>
 
