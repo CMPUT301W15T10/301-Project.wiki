@@ -1218,6 +1218,8 @@ Junit tests are located in the test package in the code section.
 
 # Expense Claims/Listing
 # Use Case 31 (US 02.03.01)
+
+<table>
   <tr>
     <td>Name:</td>
     <td>Colour Code Claims Based on Distant or Nearby Travel</td>
