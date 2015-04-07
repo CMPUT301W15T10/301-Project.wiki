@@ -4,7 +4,7 @@
 
 ***3. Test Cases:*** Removed the duplication and added more tests for some of the new functionalities such as elastic search and geotagging. 
 
-***4. Requirements Specification:***  
+***4. Requirements Specification:***  Updated in the Requirements Specifications (Use Cases) in Updated for Project Part 5 section.  
 
 ***5. OOD:*** We have added to the wiki UML page, which now includes revamped documentation guided by your emails. I have also added the UML sequence diagram. In order to condense it as you requested I ignored most calls to the android 'system' and did not add calls to the user for input such as button clicks or textual information.  
 
@@ -12,6 +12,6 @@
 
 ***7. Power Use:*** Check the wiki for "Green Advisor Paragraph Response"  
 
-***8. Re-Use Statement:***  
+***8. Re-Use Statement:***  Look at Project Part 6 Milestone in Issue Tracker.  
 
 ***9. VideoDemo:*** This will be added on Wednesday because you said not to worry about it until afterwards.  
