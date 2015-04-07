@@ -1,8 +1,8 @@
-***1. Addressing Feedback:***  
+***1. Addressing Feedback:***  We have continued to edit the javadoc as requested. Fixed the compiling errors in Eclipse. Added the ElasticSearch after Thursday as you pointed out it would take time. Cleaned up tests so there are no more duplications. Edited the UML. That covers all feedback from April 2, 2015.  
 
 ***2. Code Documentation:*** Javadoc has received a major overhaul from all members. Should follow more to your specifications of providing relationships and examples as well as highlighting important methods.  
 
-***3. Test Cases:***  
+***3. Test Cases:*** Removed the duplication and added more tests for some of the new functionalities such as elastic search and geotagging. 
 
 ***4. Requirements Specification:***  
 
